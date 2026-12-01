@@ -1,0 +1,119 @@
+# Settings and automatic sources for the conference directory.
+#
+# Source fields:
+#   kind:    labelled   – entries with "Conference: / Location: / Date: / Website:" lines (LIFT list)
+#            blocks     – a page where each event starts with a date line (AWRN, Purdue CAWS, EthoGes)
+#            list_items – a page listing events as "Title, City, dates" list items (Norecopa)
+#            sheet_csv  – your Google Form responses, published as CSV
+#   trial:   true – results go to docs/trial.json (review page: <site>/?data=trial.json), NOT the public
+#                   page. Promote a source by deleting `trial: true` once its results look right.
+#   title_first: true – the event name comes before its date line (blocks pages)
+#   filter:  topic – keep only events whose title matches `keywords` (for broad listings)
+#   enabled: false – switched off.
+# Events found by these sources are kept after they disappear from the source page, so they move
+# into the archive instead of vanishing.
+
+settings:
+  update_frequency: "weekly, on Mondays"
+  archive_years: 3                 # past conferences stay under "Show past conferences" this long
+  request_delay_seconds: 1.5
+  user_agent: "AWS-Toolbox-Conferences/1.0 (+https://www.sebastiengoumon.com)"
+  check_links: true                # review page lists starting-list links that fail
+  submit_url: ""                   # link to your Google Form; shows a "Suggest a conference" button
+
+# Topic labels used for filters. Automatic events get topics from these keywords (title only).
+topics:
+  Farm animals: [farm, livestock, dairy, cattle, cow*, pig*, swine, sheep, goat*, buiatri*, ruminant*, EAAP]
+  Poultry: [poultry, broiler*, hen*, chicken*, laying, WPSA, avian]
+  Aquatic animals: [fish, aquatic, aquaculture, crustacean*, cephalopod*, shrimp]
+  Laboratory animals & 3Rs: [laboratory, lab animal*, 3Rs, alternatives, FELASA, AALAS, LASA, EUSAAT, severe suffering, research animal*, refinement]
+  Companion animals: [companion, dog*, cat, cats, canine, feline, pet*, shelter*, anthrozoolog*, ISAZ]
+  Horses: [horse*, equine, equitation, ISES]
+  Zoo & wild animals: [zoo*, wild*, wildlife, enrichment, BIAZA, EAZA, aquari*]
+  Behaviour & cognition: [behaviour, behavior, behavioural, behavioral, ethology, etholog*, cognition, ASAB, ISAE]
+  Sentience & ethics: [sentience, ethic*, moral, philosophy, one welfare, one health]
+  Policy, law & economics: [law, legal, policy, economics, governance, legislation]
+  Precision livestock & technology: [precision, PLF, sensor*, technology, AI, artificial intelligence, digital]
+  General welfare science: [animal welfare, welfare science, UFAW, AWRN]
+
+keywords:          # used only by sources with `filter: topic`
+  - welfare
+  - etholog*
+  - behaviour
+  - behavior
+  - 3Rs
+  - alternatives
+  - laboratory animal*
+  - sentience
+  - enrichment
+  - humane
+  - refinement
+  - severe suffering
+
+exclude_keywords:  # never listed (this is a conference directory)
+  - webinar
+  - course
+  - training
+  - summer school
+  - masterclass
+  - leadership development
+  - Next steps for     # Westminster policy forums listed by AWRN
+
+hide: []           # ids or exact titles of automatic events to drop, e.g. ["a1b2c3d4e5"]
+
+sources:
+  # ---------------------------------------------------------------- review list (not public yet)
+  # LIFT COST Action list. LIFT publishes a new page per period; paste the new address when it changes.
+  - name: LIFT COST Action conference list
+    kind: labelled
+    url: https://liftanimalwelfare.eu/news/animal-behaviour-and-welfare-conferences-2026-2027/
+    home: https://liftanimalwelfare.eu/news/animal-behaviour-and-welfare-conferences-2026-2027/
+    trial: true
+
+  - name: AWRN events
+    kind: blocks
+    url: https://awrn.co.uk/all-animal-welfare-events/
+    home: https://awrn.co.uk/all-animal-welfare-events/
+    trial: true
+
+  - name: Purdue CAWS conference list
+    kind: blocks
+    url: https://vet.purdue.edu/caws/conferences.php
+    home: https://vet.purdue.edu/caws/conferences.php
+    trial: true
+
+  - name: Norecopa meetings calendar
+    kind: list_items
+    url: https://norecopa.no/meetings/meetings-calendar
+    home: https://norecopa.no/meetings/meetings-calendar
+    include_words: [congress, conference, symposium, meeting, summit, forum]
+    default_topics: [Laboratory animals & 3Rs]
+    trial: true
+
+  - name: Ethological Society meetings list
+    kind: blocks
+    url: https://www.etho-ges.de/wordpress/?p=40
+    home: https://www.etho-ges.de/wordpress/?p=40
+    default_topics: [Behaviour & cognition]
+    title_first: true          # on this page the event name comes before its date
+    trial: true
+
+  # ---------------------------------------------------------------- your Google Form
+  # Publish the form's response sheet as CSV (File > Share > Publish to web > CSV) and paste the link.
+  # Rows go to the review list; type "yes" in the sheet's "Approved" column to make one public.
+  - name: Suggested by visitors
+    kind: sheet_csv
+    url: ""
+    home: https://www.sebastiengoumon.com
+    columns:
+      name: Conference name
+      start: Start date
+      end: End date
+      city: City
+      country: Country
+      format: Format
+      url: Website
+      abstract_deadline: Abstract deadline
+      organiser: Organiser
+      approved: Approved
+    enabled: false

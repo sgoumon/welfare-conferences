@@ -1,0 +1,595 @@
+# Hand-checked conferences (the "starting list"). These always appear on the public page.
+# Researched on 1 Dec 2026 from the organisers' own pages where possible.
+#
+# One entry per edition. Fields:
+#   name                  – full name of this edition (required)
+#   series                – short name shared by all editions, e.g. "ISAE Congress". Lets the review
+#                           page warn you when an edition is over and the next one isn't listed yet.
+#   organiser
+#   start, end            – YYYY-MM-DD. Leave both out and set `year:` if dates aren't announced yet.
+#   city, country, format – format: in person | online | hybrid
+#   url                   – official page
+#   abstract_deadline     – YYYY-MM-DD (leave out if unknown)
+#   registration_deadline – YYYY-MM-DD, early-bird or final, say which in notes
+#   topics                – choose from the list in sources.yaml (topics:)
+#   notes                 – short free text shown on the page
+#   verify: true          – shows "check details" on the page (facts from a third-party listing)
+#
+# Past editions stay on the page under "Show past conferences" for archive_years (sources.yaml).
+
+conferences:
+
+  # ------------------------------------------------------------------ upcoming
+  - name: ASAB & PSGB Winter Conference 2026 – Social Learning and Culture
+    series: ASAB Winter
+    organiser: Association for the Study of Animal Behaviour & Primate Society of Great Britain
+    start: 2026-12-08
+    end: 2026-12-10
+    city: Edinburgh
+    country: United Kingdom
+    format: in person
+    url: https://asabpsgbwinter.github.io/2026/
+    abstract_deadline: 2026-08-15
+    topics: [Behaviour & cognition]
+    notes: ASAB days 8–9 Dec, PSGB day 10 Dec.
+
+  - name: SCAW Annual Winter Conference 2026
+    series: SCAW Winter
+    organiser: Scientists Center for Animal Welfare
+    start: 2026-12-07
+    end: 2026-12-08
+    city: San Antonio, TX
+    country: United States
+    format: in person
+    url: https://www.scaw.com/annual-winter-conference
+    topics: [Laboratory animals & 3Rs]
+
+  - name: LARN 2026 – Large Animal Research Network Conference
+    series: LARN
+    organiser: Large Animal Research Network
+    start: 2026-12-15
+    end: 2026-12-16
+    city: Edinburgh (Easter Bush Campus)
+    country: United Kingdom
+    format: in person
+    url: https://vet.ed.ac.uk/roslin/engineering-biology/training-events/events
+    topics: [Laboratory animals & 3Rs, Farm animals]
+
+  - name: 1st Scientific Conference on Animal Health & Welfare (EUP AH&W)
+    series: EUP AH&W Scientific Conference
+    organiser: European Partnership on Animal Health & Welfare
+    start: 2027-01-19
+    end: 2027-01-22
+    city: Milan
+    country: Italy
+    format: in person
+    url: https://eupahw.eu/scientific-conference
+    abstract_deadline: 2026-08-31
+    topics: [Farm animals, General welfare science]
+
+  - name: 3rd Annual Behavior Management Symposium (AALAE)
+    series: AALAE Symposium
+    organiser: American Association of Laboratory Animal Enrichment
+    start: 2027-02-08
+    end: 2027-02-10
+    format: online
+    url: https://norecopa.no/meetings/meetings-calendar
+    topics: [Laboratory animals & 3Rs, Behaviour & cognition]
+    notes: Link goes to the Norecopa calendar listing.
+
+  - name: EUSAAT Congress 2027
+    series: EUSAAT Congress
+    organiser: European Society for Alternatives to Animal Testing
+    start: 2027-02-17
+    end: 2027-02-19
+    city: Linz
+    country: Austria
+    format: in person
+    url: https://norecopa.no/meetings/meetings-calendar
+    topics: [Laboratory animals & 3Rs]
+    notes: European congress on the 3Rs and new approach methodologies. Link goes to the Norecopa calendar listing.
+
+  - name: ETHO 2027 – Annual Meeting of the Ethological Society
+    series: EthoGes Annual Meeting
+    organiser: Ethologische Gesellschaft, hosted by the Max Planck Institute of Animal Behavior
+    start: 2027-02-24
+    end: 2027-02-27
+    city: Konstanz
+    country: Germany
+    format: in person
+    url: https://plan.events.mpg.de/event/777/
+    topics: [Behaviour & cognition]
+
+  - name: IOCAN 2027 – 5th International Online Conference on Animals
+    series: IOCAN
+    organiser: MDPI (journal Animals)
+    start: 2027-03-22
+    end: 2027-03-24
+    format: online
+    url: https://sciforum.net/event/iocan2027
+    topics: [General welfare science, Sentience & ethics]
+    notes: Abstract submission has closed.
+
+  - name: CenSAS 10th Anniversary Conference
+    series: CenSAS Conference
+    organiser: Centre for Sustainable Animal Stewardship (Utrecht University & Wageningen UR)
+    start: 2027-05-12
+    end: 2027-05-13
+    city: Utrecht
+    country: Netherlands
+    format: in person
+    url: https://www.uu.nl/en/events/censas-10th-anniversary-conference
+    abstract_deadline: 2026-10-19
+    topics: [Sentience & ethics, General welfare science]
+    notes: First-round abstracts closed 19 Oct 2026; final versions due 21 Dec 2026.
+
+  - name: "SENTIENCE: Science, Ethics, Law"
+    series: LSE Sentience Conference
+    organiser: Jeremy Coller Centre for Animal Sentience, LSE
+    start: 2027-05-17
+    end: 2027-05-18
+    city: London (Senate House)
+    country: United Kingdom
+    format: in person
+    url: https://www.lse.ac.uk/sentience/news/sentience-science-ethics-law-call-for-abstracts
+    abstract_deadline: 2026-12-11
+    topics: [Sentience & ethics, Policy, law & economics]
+
+  - name: 4th U.S. Precision Livestock Farming Conference
+    series: US PLF Conference
+    organiser: University of Georgia
+    start: 2027-05-24
+    end: 2027-05-27
+    city: Athens, GA
+    country: United States
+    format: in person
+    url: https://iipa.uga.edu/precision-livestock-farming-conference/
+    topics: [Precision livestock & technology, Farm animals]
+    notes: Abstract submission opened 1 Sep 2026.
+
+  - name: XII European Symposium on Poultry Welfare
+    series: European Symposium on Poultry Welfare
+    organiser: World's Poultry Science Association (WPSA)
+    start: 2027-05-31
+    end: 2027-06-03
+    city: Glasgow
+    country: United Kingdom
+    format: in person
+    url: https://espw2027.com/
+    abstract_deadline: 2026-11-02
+    registration_deadline: 2027-03-12
+    topics: [Poultry, Farm animals]
+    notes: Registration deadline shown is early-bird.
+
+  - name: "17th FELASA Congress – Innovation, Ethics, and the 3Rs in a Changing World"
+    series: FELASA Congress
+    organiser: Federation of European Laboratory Animal Science Associations
+    start: 2027-06-07
+    end: 2027-06-10
+    city: Cologne
+    country: Germany
+    format: in person
+    url: https://felasa.eu/events
+    topics: [Laboratory animals & 3Rs]
+
+  - name: Animal Welfare Economics Conference 2027
+    series: Animal Welfare Economics Conference
+    organiser: Toulouse School of Economics & Animal Welfare Economics Working Group
+    start: 2027-06-10
+    end: 2027-06-11
+    city: Toulouse
+    country: France
+    format: in person
+    url: https://www.tse-fr.eu/animal-welfare-economics-conference-2027
+    topics: [Policy, law & economics]
+
+  - name: Science for Animal Welfare 2027
+    series: Science for Animal Welfare conference
+    organiser: Science for Animal Welfare
+    start: 2027-06-16
+    end: 2027-06-17
+    format: online
+    url: https://scienceforanimalwelfare.org/event/science-for-animal-welfare-2027/
+    topics: [General welfare science]
+    notes: Save-the-date; organisers say details may change.
+
+  - name: Animal Behavior Society Annual Meeting 2027
+    series: ABS Annual Meeting
+    organiser: Animal Behavior Society
+    start: 2027-07-14
+    end: 2027-07-18
+    city: Phoenix, AZ
+    country: United States
+    format: in person
+    url: https://www.animalbehaviorsociety.org/
+    topics: [Behaviour & cognition]
+
+  - name: "ISES 2027 – Tradition in Transition: Science Guiding Equestrian Future"
+    series: ISES Conference
+    organiser: International Society for Equitation Science, hosted by the Faculty of Veterinary Medicine, University of Lisbon
+    start: 2027-07-14
+    end: 2027-07-16
+    city: Lisbon
+    country: Portugal
+    format: in person
+    url: https://www.equitationscience.com/2027-conference
+    topics: [Horses]
+    notes: Abstract and registration details expected in 2027.
+
+  - name: 60th ISAE International Congress
+    series: ISAE Congress
+    organiser: International Society for Applied Ethology
+    start: 2027-08-02
+    end: 2027-08-06
+    city: Vienna
+    country: Austria
+    format: in person
+    url: https://www.vetmeduni.ac.at/isae2027
+    topics: [General welfare science, Behaviour & cognition, Farm animals]
+
+  - name: WC14 – 14th World Congress on Alternatives and Animal Use in the Life Sciences
+    series: World Congress on Alternatives
+    organiser: Alternatives Congress Trust
+    start: 2027-08-15
+    end: 2027-08-19
+    city: Seoul (COEX)
+    country: South Korea
+    format: in person
+    topics: [Laboratory animals & 3Rs]
+    verify: true
+    notes: Dates from a February 2025 press report; no official website found yet.
+
+  - name: 78th EAAP Annual Meeting
+    series: EAAP Annual Meeting
+    organiser: European Federation of Animal Science
+    start: 2027-08-23
+    end: 2027-08-27
+    city: Dublin
+    country: Ireland
+    format: in person
+    url: https://meetings.eaap.org/
+    topics: [Farm animals, Precision livestock & technology]
+    verify: true
+    notes: Dates from the LIFT COST Action conference list; no official meeting page yet.
+
+  # ---- added 1 Dec 2026 from the LIFT COST Action list (liftanimalwelfare.eu) and other searches
+  - name: Pig Research Summit 2027
+    series: Pig Research Summit
+    start: 2027-02-10
+    end: 2027-02-11
+    city: Copenhagen
+    country: Denmark
+    format: in person
+    url: https://pigresearchsummit.com/
+    topics: [Farm animals]
+    verify: true
+    notes: Abstract submission has closed.
+
+  - name: ASAB Spring Conference 2027
+    series: ASAB Spring
+    organiser: Association for the Study of Animal Behaviour
+    start: 2027-04-07
+    end: 2027-04-09
+    city: Portsmouth (University of Portsmouth)
+    country: United Kingdom
+    format: in person
+    url: https://www.asab.org/conferences-events/2027/4/7/asab-spring-2027
+    topics: [Behaviour & cognition]
+    verify: true
+
+  - name: Measuring Behavior 2027
+    series: Measuring Behavior
+    start: 2027-04-28
+    end: 2027-04-30
+    city: Düsseldorf
+    country: Germany
+    format: in person
+    url: https://www.measuringbehavior.org/
+    abstract_deadline: 2026-11-06
+    topics: [Behaviour & cognition, Precision livestock & technology]
+    verify: true
+
+  - name: ESPHM 2027 – European Symposium of Porcine Health Management
+    series: ESPHM
+    start: 2027-05-12
+    end: 2027-05-14
+    city: Rennes
+    country: France
+    format: in person
+    url: https://www.esphm2027.org/
+    topics: [Farm animals]
+    verify: true
+
+  - name: AI4AS 2027 – Artificial Intelligence for Animal Science
+    series: AI4AS
+    organiser: European Federation of Animal Science (EAAP)
+    start: 2027-06-07
+    end: 2027-06-09
+    city: Uppsala
+    country: Sweden
+    format: in person
+    url: https://ai4as.eaap.org/
+    topics: [Precision livestock & technology, Farm animals]
+    verify: true
+
+  - name: EAAP International Pig Science Forum
+    series: EAAP Pig Science Forum
+    organiser: European Federation of Animal Science (EAAP)
+    start: 2027-06-23
+    end: 2027-06-25
+    city: Bologna
+    country: Italy
+    format: in person
+    url: https://eaap.org/eaap-event/eaap-international-pig-science-forum/
+    topics: [Farm animals]
+    verify: true
+
+  - name: 10th International Conference on the Welfare Assessment of Animals at Farm Level (WAFL 2027)
+    series: WAFL
+    start: 2027-06-30
+    end: 2027-07-02
+    city: Barcelona
+    country: Spain
+    format: in person
+    url: https://www.wafl2027bcn.org/
+    topics: [Farm animals, General welfare science]
+    verify: true
+    notes: Held every three years. Abstract deadline not announced yet.
+
+  - name: Behaviour 2027 – International Ethological Congress (ASAB Summer)
+    series: Behaviour (International Ethological Congress)
+    start: 2027-08-23
+    end: 2027-08-27
+    city: Vienna
+    country: Austria
+    format: in person
+    url: https://behaviour2027.eventsairsite.com/
+    topics: [Behaviour & cognition]
+    verify: true
+    notes: Abstract submission expected December 2026 – March 2027.
+
+  - name: ECBB 2028 – European Conference for Behavioural Biology
+    series: ECBB
+    year: 2028
+    city: Dublin
+    country: Ireland
+    format: in person
+    topics: [Behaviour & cognition]
+    verify: true
+    notes: Announced by the ECBB 2026 organisers; dates and website not published yet.
+
+  - name: 9th International Conference on the Welfare Assessment of Animals at Farm Level (WAFL 2024)
+    series: WAFL
+    organiser: WAFL with the EAAP Health and Welfare Commission
+    start: 2024-08-30
+    end: 2024-08-31
+    city: Florence
+    country: Italy
+    format: in person
+    url: https://wafl2024.eaap.org/
+    topics: [Farm animals, General welfare science]
+
+  # ------------------------------------------------------------------ past (archive)
+  - name: 9th Animal Welfare Science Symposium
+    series: SLU Animal Welfare Science Symposium
+    organiser: Swedish University of Agricultural Sciences (SLU)
+    start: 2026-05-19
+    end: 2026-05-20
+    city: Uppsala
+    country: Sweden
+    format: in person
+    url: https://www.slu.se/en/departments/department-of-applied-animal-science-and-welfare/conferences/animal-welfare-science-symposium
+    abstract_deadline: 2026-04-28
+    topics: [General welfare science]
+
+  - name: 10th UK & Ireland Regional Environmental Enrichment Conference (REEC)
+    series: REEC UK & Ireland
+    organiser: SHAPE-UK and Ireland
+    start: 2026-05-18
+    end: 2026-05-20
+    city: Drayton Manor Zoo
+    country: United Kingdom
+    format: in person
+    url: https://biaza.org.uk/events/detail/10th-uk-and-ireland-regional-environmental-enrichment-conference
+    topics: [Zoo & wild animals]
+
+  - name: Canine Science Conference 2026
+    series: Canine Science Conference
+    organiser: Canine Science Society
+    start: 2026-06-04
+    end: 2026-06-06
+    city: Vancouver, BC
+    country: Canada
+    format: in person
+    url: https://www.caninesciencesociety.org/
+    topics: [Companion animals, Behaviour & cognition]
+
+  - name: Swiss Fish Welfare Meeting 2026
+    series: Swiss Fish Welfare Meeting
+    organiser: Institute for Fish and Wildlife Health, University of Bern
+    start: 2026-06-08
+    end: 2026-06-08
+    city: Lausanne (EPFL)
+    country: Switzerland
+    format: in person
+    url: https://www.fiwi.vetsuisse.unibe.ch/continued_education/swiss_fish_welfare_meeting_2026/index_eng.html
+    topics: [Aquatic animals, Laboratory animals & 3Rs]
+
+  - name: ISAE South-West Europe Regional Meeting 2026
+    series: ISAE South-West Europe Regional Meeting
+    organiser: ISAE South-West Europe region & University of Milan
+    start: 2026-06-18
+    end: 2026-06-19
+    city: Lodi
+    country: Italy
+    format: in person
+    url: https://benessereanimale.unimi.it/
+    abstract_deadline: 2026-05-23
+    topics: [General welfare science, Farm animals, Companion animals]
+
+  - name: UFAW Centenary Conference 2026
+    series: UFAW Conference
+    organiser: Universities Federation for Animal Welfare
+    start: 2026-06-23
+    end: 2026-06-25
+    city: London (Senate House)
+    country: United Kingdom
+    format: in person
+    url: https://www.scienceforanimalwelfare2026.org/
+    topics: [General welfare science]
+
+  - name: Animal Welfare Economics Conference 2026
+    series: Animal Welfare Economics Conference
+    organiser: Animal Welfare Economics Working Group
+    start: 2026-06-29
+    end: 2026-06-30
+    city: Chicago, IL
+    country: United States
+    format: in person
+    url: https://www.aw-econ.org/community/conferences
+    topics: [Policy, law & economics]
+
+  - name: 35th International Society for Anthrozoology Conference
+    series: ISAZ Conference
+    organiser: International Society for Anthrozoology
+    start: 2026-07-01
+    end: 2026-07-03
+    city: Paris
+    country: France
+    format: in person
+    url: https://isaz.net/
+    topics: [Companion animals, Sentience & ethics]
+
+  - name: World's Poultry Congress 2026
+    series: World's Poultry Congress
+    organiser: World's Poultry Science Association (WPSA)
+    start: 2026-07-13
+    end: 2026-07-17
+    city: Toronto
+    country: Canada
+    format: in person
+    url: https://wpsa.com/
+    topics: [Poultry]
+
+  - name: Animal Behavior Society Annual Meeting 2026
+    series: ABS Annual Meeting
+    organiser: Animal Behavior Society
+    start: 2026-07-14
+    end: 2026-07-18
+    city: Cincinnati, OH
+    country: United States
+    format: in person
+    url: https://www.animalbehaviorsociety.org/2026/
+    topics: [Behaviour & cognition]
+
+  - name: ISBE 2026 Congress
+    series: ISBE Congress
+    organiser: International Society for Behavioral Ecology
+    start: 2026-07-20
+    end: 2026-07-24
+    city: Turin
+    country: Italy
+    format: in person
+    url: https://en.unito.it/events/international-society-behavioral-ecology-isbe-congress
+    topics: [Behaviour & cognition, Zoo & wild animals]
+
+  - name: 59th ISAE International Congress
+    series: ISAE Congress
+    organiser: International Society for Applied Ethology
+    start: 2026-08-10
+    end: 2026-08-14
+    city: Greater Noida (Gautam Buddha University)
+    country: India
+    format: in person
+    url: https://isae2026delhi.in/
+    topics: [General welfare science, Behaviour & cognition, Farm animals]
+
+  - name: "21st ISES Conference – The Nature of Horses"
+    series: ISES Conference
+    organiser: International Society for Equitation Science & Aarhus University
+    start: 2026-08-11
+    end: 2026-08-13
+    city: Billund
+    country: Denmark
+    format: hybrid
+    url: https://www.equitationscience.com/2026-conference
+    topics: [Horses]
+
+  - name: ECBB 2026 – European Conference for Behavioural Biology (ASAB Summer)
+    series: ECBB
+    organiser: ASAB & Ethologische Gesellschaft, hosted by Anglia Ruskin University
+    start: 2026-09-01
+    end: 2026-09-04
+    city: Cambridge
+    country: United Kingdom
+    format: in person
+    url: https://www.aru.ac.uk/science-and-engineering/conferences-and-events/ecbb-2026
+    topics: [Behaviour & cognition]
+
+  - name: 77th EAAP Annual Meeting
+    series: EAAP Annual Meeting
+    organiser: European Federation of Animal Science
+    start: 2026-09-07
+    end: 2026-09-11
+    city: Hamburg
+    country: Germany
+    format: in person
+    url: https://meetings.eaap.org/
+    abstract_deadline: 2026-03-01
+    topics: [Farm animals, Precision livestock & technology]
+
+  - name: 12th European Conference on Precision Livestock Farming (ECPLF 2026)
+    series: ECPLF
+    organiser: European Association for Precision Livestock Farming
+    start: 2026-09-14
+    end: 2026-09-17
+    city: Valencia
+    country: Spain
+    format: in person
+    url: https://ecplf2026.com/
+    topics: [Precision livestock & technology, Farm animals]
+
+  - name: "AWRN at 10: Learning from the Past, Shaping the Future (10th AWRN Annual Meeting)"
+    series: AWRN Annual Meeting
+    organiser: Animal Welfare Research Network
+    start: 2026-09-16
+    end: 2026-09-18
+    city: Chester Zoo
+    country: United Kingdom
+    format: in person
+    url: https://awrn.co.uk/eventcategory/past-events/
+    topics: [General welfare science]
+
+  - name: AALAS National Meeting 2026
+    series: AALAS National Meeting
+    organiser: American Association for Laboratory Animal Science
+    start: 2026-10-25
+    end: 2026-10-29
+    city: Houston, TX
+    country: United States
+    format: in person
+    url: https://www.aalas.org/meeting/main
+    topics: [Laboratory animals & 3Rs]
+
+  - name: 5th Swiss Animal-Environmental Ethics Network Meeting
+    series: Swiss Animal-Environmental Ethics Network Meeting
+    organiser: University of Fribourg
+    start: 2026-11-05
+    end: 2026-11-05
+    city: Fribourg
+    country: Switzerland
+    format: in person
+    url: https://www.unifr.ch/env/en/info/fifth-swiss-animal-environmental-ethics-network-meeting/
+    abstract_deadline: 2026-09-27
+    topics: [Sentience & ethics]
+
+  - name: 6th RSPCA UK Focus on Severe Suffering meeting
+    series: RSPCA Focus on Severe Suffering
+    organiser: RSPCA
+    start: 2026-11-23
+    end: 2026-11-23
+    city: Birmingham
+    country: United Kingdom
+    format: in person
+    url: https://nc3rs.org.uk/events/6th-rspca-uk-focus-severe-suffering-meeting
+    topics: [Laboratory animals & 3Rs]
