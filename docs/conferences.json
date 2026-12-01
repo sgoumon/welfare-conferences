@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:24:45+00:00",
+ "updated": "2026-12-01T20:40:34+00:00",
  "today": "2026-12-01",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
@@ -10,6 +10,41 @@
    "status": "ok",
    "count": 50,
    "trial": false
+  },
+  {
+   "name": "LIFT COST Action conference list",
+   "home": "https://liftanimalwelfare.eu/news/animal-behaviour-and-welfare-conferences-2026-2027/",
+   "status": "ok",
+   "count": 12,
+   "trial": true
+  },
+  {
+   "name": "AWRN events",
+   "home": "https://awrn.co.uk/all-animal-welfare-events/",
+   "status": "ok",
+   "count": 8,
+   "trial": true
+  },
+  {
+   "name": "Purdue CAWS conference list",
+   "home": "https://vet.purdue.edu/caws/conferences.php",
+   "status": "ok",
+   "count": 10,
+   "trial": true
+  },
+  {
+   "name": "Norecopa meetings calendar",
+   "home": "https://norecopa.no/meetings/meetings-calendar",
+   "status": "ok",
+   "count": 27,
+   "trial": true
+  },
+  {
+   "name": "Ethological Society meetings list",
+   "home": "https://www.etho-ges.de/wordpress/?p=40",
+   "status": "ok",
+   "count": 4,
+   "trial": true
   }
  ],
  "conferences": [
