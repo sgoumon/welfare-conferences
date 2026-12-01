@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animal welfare science conferences</title>
+<style>
+  :root{--ink:#1f2a24;--muted:#5d6b63;--line:#dde5e0;--soft:#f5f8f6;--accent:#2f6f4e;--accent-soft:#e3f0e8;--warn:#a4511b;--warn-soft:#fbeee4}
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+  .wrap{max-width:980px;margin:0 auto;padding:18px 16px 30px}
+  header h1{font-size:1.45rem;margin:0 0 4px;line-height:1.25}
+  header p{margin:0;color:var(--muted)}
+  .fresh{margin-top:8px;font-size:.88rem;color:var(--muted)}
+  .fresh b{color:var(--ink);font-weight:600}
+  .stale{margin:12px 0 0;padding:9px 12px;border-radius:8px;background:var(--warn-soft);color:var(--warn);font-size:.9rem}
+  .review{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:var(--warn-soft);color:var(--warn);font-size:.9rem}
+  .controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:8px;margin:18px 0 8px}
+  .controls input,.controls select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+  .controls input:focus,.controls select:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+  .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;color:var(--muted);font-size:.9rem;margin-bottom:10px}
+  .bar .opts{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+  .bar label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+  .bar select{border:1px solid var(--line);border-radius:6px;padding:3px 6px;font:inherit;background:#fff}
+  .month{margin:18px 0 6px;font-size:.82rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+  .list{display:flex;flex-direction:column;gap:10px}
+  .conf{border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:76px 1fr auto;gap:4px 14px;background:#fff}
+  .conf:hover{border-color:#b9c7bf}
+  .conf.past{background:var(--soft)}
+  .when{grid-row:1 / span 3;text-align:center;border-radius:8px;background:var(--accent-soft);color:var(--accent);padding:6px 4px;align-self:start;line-height:1.2}
+  .when b{display:block;font-size:1.05rem}
+  .when small{display:block;font-size:.75rem}
+  .conf.past .when{background:#eceeed;color:var(--muted)}
+  .conf h2{font-size:1.02rem;margin:0;line-height:1.35}
+  .conf h2 a{color:var(--ink);text-decoration:none}
+  .conf h2 a:hover{color:var(--accent);text-decoration:underline}
+  .meta{color:var(--muted);font-size:.9rem}
+  .meta span+span::before{content:" · "}
+  .note{font-size:.86rem;color:var(--muted)}
+  .check{color:var(--warn)}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+  .tag{font-size:.78rem;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--muted);border:1px solid var(--line)}
+  .tag.fmt{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+  .dl{grid-row:1 / span 3;grid-column:3;text-align:right;white-space:nowrap;align-self:start;font-size:.88rem}
+  .dl b{display:block;font-size:.92rem}
+  .dl small{color:var(--muted);display:block}
+  .dl.soon b{color:var(--warn)}
+  .dl.closed b,.dl.none b{color:var(--muted);font-weight:500}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;font-size:.85rem}
+  .actions a,.actions button{color:var(--accent);background:none;border:0;padding:0;font:inherit;cursor:pointer;text-decoration:underline}
+  .src{font-size:.8rem;color:var(--muted)}
+  .src a{color:var(--muted)}
+  .empty{padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}
+  .more{display:block;margin:14px auto 0;padding:8px 16px;border:1px solid var(--accent);border-radius:8px;background:#fff;color:var(--accent);font:inherit;cursor:pointer}
+  .more:hover{background:var(--accent-soft)}
+  .more[hidden]{display:none}
+  .attention{margin:16px 0;border:1px solid var(--warn);border-radius:10px;padding:10px 14px;background:#fff}
+  .attention h2{font-size:1rem;margin:0 0 6px;color:var(--warn)}
+  .attention ul{margin:0;padding-left:18px}
+  .attention li{margin:3px 0;font-size:.9rem}
+  .attention a{color:var(--accent)}
+  footer{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+  footer a{color:var(--accent)}
+  footer p{margin:6px 0}
+  .btn{display:inline-block;padding:7px 12px;border-radius:8px;background:var(--accent);color:#fff!important;text-decoration:none;font-size:.9rem}
+  .btn[hidden]{display:none}
+  .btn.ghost{background:#fff;color:var(--accent)!important;border:1px solid var(--accent)}
+  .toprow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  @media (max-width:700px){
+    .controls{grid-template-columns:1fr 1fr}
+    .controls .q{grid-column:1 / -1}
+    .conf{grid-template-columns:64px 1fr}
+    .dl{grid-row:auto;grid-column:2;text-align:left}
+    .dl b,.dl small{display:inline;margin-right:6px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 id="title">Conferences in animal welfare science</h1>
+    <p>Congresses, symposia and meetings on animal welfare, behaviour, ethics and the 3Rs. Always check dates and deadlines on the official website.</p>
+    <p class="fresh"><span id="freq">Updated automatically every week</span> · <span id="lastrun">Last update: loading…</span></p>
+    <p class="stale" id="stale" hidden></p>
+    <p class="review" id="review" hidden>Review page: these events come from sources that are not public yet. Check them, then promote a source in sources.yaml by deleting <code>trial: true</code>.</p>
+    <div class="toprow">
+      <a class="btn ghost" id="subscribe" href="conferences.ics">Add all to my calendar</a>
+      <a class="btn" id="suggest" href="#" target="_blank" rel="noopener" hidden>Suggest a conference</a>
+    </div>
+  </header>
+
+  <section class="attention" id="attention" hidden>
+    <h2>Needs your attention</h2>
+    <ul id="attentionList"></ul>
+  </section>
+
+  <div class="controls">
+    <input class="q" id="q" type="search" placeholder="Search name, organiser, city…" aria-label="Search">
+    <select id="topic" aria-label="Topic"><option value="">All topics</option></select>
+    <select id="region" aria-label="Region"><option value="">All regions</option></select>
+    <select id="format" aria-label="Format">
+      <option value="">Any format</option>
+      <option value="in person">In person</option>
+      <option value="online">Online</option>
+      <option value="hybrid">Hybrid</option>
+    </select>
+  </div>
+  <div class="bar">
+    <div class="opts">
+      <label><input type="checkbox" id="open"> Abstract submission still open</label>
+      <label><input type="checkbox" id="past"> Show past conferences</label>
+    </div>
+    <label>Sort by
+      <select id="sort">
+        <option value="date">Date</option>
+        <option value="deadline">Abstract deadline</option>
+      </select>
+    </label>
+  </div>
+  <div class="bar"><span id="count">Loading…</span></div>
+  <div class="list" id="list"></div>
+  <button class="more" id="more" hidden></button>
+
+  <footer>
+    <p>Sources: <span id="sources">–</span>.</p>
+    <p>Calendar feed: copy the link of “Add all to my calendar” and paste it into Outlook or Google Calendar as an internet calendar to receive updates automatically.</p>
+    <p id="updated"></p>
+  </footer>
+</div>
+
+<script>
+(async function(){
+  const PAGE_SIZE = 25;          // conferences shown before "Show more"
+  const STALE_DAYS = 10;         // warn if the weekly update has not run for this long
+  const SOON_DAYS = 14;          // deadlines within this many days are highlighted
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
+  const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const MONTH_FULL = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  const d = s => { const [y,m,dd] = s.split("-").map(Number); return new Date(Date.UTC(y, m-1, dd)); };
+  const today = (() => { const n = new Date(); return new Date(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())); })();
+  const daysUntil = s => Math.round((d(s) - today) / 86400000);
+  const fmtDate = s => { const x = d(s); return `${x.getUTCDate()} ${MON[x.getUTCMonth()]} ${x.getUTCFullYear()}`; };
+
+  const review = new URLSearchParams(location.search).get("data") === "trial.json";
+  const file = review ? "trial.json" : "conferences.json";
+  let data;
+  try {
+    const res = await fetch(file + "?v=" + Date.now());
+    data = await res.json();
+  } catch (e) {
+    $("count").textContent = "The list could not be loaded. It will appear after the first update.";
+    return;
+  }
+  if (review){ $("title").textContent = "Review: conferences from trial sources (not public)"; $("review").hidden = false; }
+
+  // Header: update info
+  $("freq").textContent = "Updated automatically " + (data.update_frequency || "every week");
+  const upd = new Date(data.updated);
+  const updText = upd.toLocaleString("en-GB", {day:"numeric", month:"short", year:"numeric", hour:"2-digit", minute:"2-digit", timeZone:"Europe/Zurich"});
+  const ageDays = (Date.now() - upd) / 86400000;
+  const ago = ageDays < 1 ? "today" : ageDays < 2 ? "yesterday" : `${Math.floor(ageDays)} days ago`;
+  $("lastrun").innerHTML = `Last update: <b>${esc(ago)}</b> (${esc(updText)} Swiss time)`;
+  $("updated").textContent = `Last updated ${updText} (Swiss time).`;
+  if (ageDays > STALE_DAYS){
+    $("stale").hidden = false;
+    $("stale").textContent = `This list has not been refreshed since ${updText}. Please check dates on each conference website.`;
+  }
+  if (safeUrl(data.submit_url) && !review){ $("suggest").href = data.submit_url; $("suggest").hidden = false; }
+  if (review) $("subscribe").hidden = true;
+
+  // Footer: sources
+  $("sources").innerHTML = (data.sources || []).filter(s => !s.trial || review).map(s => {
+    const name = safeUrl(s.home) ? `<a href="${esc(s.home)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name);
+    const bad = s.status && s.status !== "ok" ? ` <span class="check">(${esc(s.status.startsWith("failed") ? "temporarily unavailable" : s.status)})</span>` : "";
+    return name + bad;
+  }).join(", ");
+
+  // Review page: attention list
+  if (review && (data.attention || []).length){
+    $("attention").hidden = false;
+    $("attentionList").innerHTML = data.attention.map(a =>
+      `<li><b>${esc(a.type)}:</b> ${safeUrl(a.url) ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>` : esc(a.name)} – ${esc(a.detail)}</li>`).join("");
+  }
+
+  const items = (data.conferences || []).map(c => ({
+    ...c,
+    isPast: c.end ? d(c.end) < today : (c.year && c.year < today.getUTCFullYear()),
+    text: [c.name, c.series, c.organiser, c.city, c.country, c.notes, (c.topics||[]).join(" ")].join(" ").toLowerCase()
+  }));
+
+  // Filters
+  const uniq = arr => [...new Set(arr.filter(Boolean))].sort((a,b) => a.localeCompare(b));
+  uniq(items.flatMap(c => c.topics || [])).forEach(t => $("topic").insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`));
+  uniq(items.map(c => c.region)).forEach(r => $("region").insertAdjacentHTML("beforeend", `<option>${esc(r)}</option>`));
+
+  function dateBadge(c){
+    if (!c.start) return `<b>TBA</b><small>${esc(c.year || "")}</small>`;
+    const s = d(c.start), e = d(c.end || c.start);
+    let day = String(s.getUTCDate());
+    if (+e !== +s){
+      day += s.getUTCMonth() === e.getUTCMonth() ? `–${e.getUTCDate()}` : `–${e.getUTCDate()} ${MON[e.getUTCMonth()]}`;
+    }
+    return `<b>${esc(day)}</b><small>${MON[s.getUTCMonth()]} ${s.getUTCFullYear()}</small>`;
+  }
+  function deadline(c){
+    if (!c.abstract_deadline){
+      return c.isPast ? "" : `<div class="dl none"><b>Abstract deadline</b><small>not listed</small></div>`;
+    }
+    const n = daysUntil(c.abstract_deadline);
+    if (n < 0) return `<div class="dl closed"><b>Abstracts closed</b><small>${esc(fmtDate(c.abstract_deadline))}</small></div>`;
+    const left = n === 0 ? "today" : n === 1 ? "1 day left" : `${n} days left`;
+    return `<div class="dl ${n <= SOON_DAYS ? "soon" : ""}"><b>Abstracts by ${esc(fmtDate(c.abstract_deadline))}</b><small>${esc(left)}</small></div>`;
+  }
+  function card(c){
+    const url = safeUrl(c.url);
+    const title = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(c.name)}</a>` : esc(c.name);
+    const place = [c.city, c.country].filter(Boolean).join(", ");
+    const meta = [c.organiser && `<span>${esc(c.organiser)}</span>`, place && `<span>${esc(place)}</span>`].filter(Boolean).join("");
+    const reg = c.registration_deadline && daysUntil(c.registration_deadline) >= 0 ? `Registration deadline ${fmtDate(c.registration_deadline)}. ` : "";
+    const note = (reg || c.notes || c.verify) ? `<div class="note">${esc(reg)}${esc(c.notes || "")}${c.verify ? ' <span class="check">Details from a secondary source – please check.</span>' : ""}</div>` : "";
+    const tags = `<div class="tags"><span class="tag fmt">${esc(c.format || "in person")}</span>${(c.topics || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>`;
+    const src = c.origin === "auto" ? `<span class="src">Found on ${safeUrl(c.source_url) ? `<a href="${esc(c.source_url)}" target="_blank" rel="noopener">${esc(c.source)}</a>` : esc(c.source)}</span>` : "";
+    const cal = c.start ? `<button type="button" data-ics="${esc(c.id)}">Add to calendar</button>` : "";
+    const site = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">Website</a>` : "";
+    return `<article class="conf ${c.isPast ? "past" : ""}">
+      <div class="when">${dateBadge(c)}</div>
+      <div><h2>${title}</h2>${meta ? `<div class="meta">${meta}</div>` : ""}${note}${tags}
+        <div class="actions">${site}${cal}${src}</div></div>
+      ${deadline(c)}
+    </article>`;
+  }
+
+  let shown = PAGE_SIZE;
+  function filtered(){
+    const q = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const topic = $("topic").value, region = $("region").value, fmt = $("format").value;
+    const openOnly = $("open").checked, past = $("past").checked;
+    let list = items.filter(c =>
+      (past || !c.isPast) &&
+      (!topic || (c.topics || []).includes(topic)) &&
+      (!region || c.region === region) &&
+      (!fmt || c.format === fmt) &&
+      (!openOnly || (c.abstract_deadline && daysUntil(c.abstract_deadline) >= 0)) &&
+      q.every(w => c.text.includes(w)));
+    const byDate = (a,b) => (a.start || `${a.year||9999}-12-31`).localeCompare(b.start || `${b.year||9999}-12-31`) || a.name.localeCompare(b.name);
+    if ($("sort").value === "deadline"){
+      const key = c => c.abstract_deadline && daysUntil(c.abstract_deadline) >= 0 ? c.abstract_deadline : "9999";
+      list.sort((a,b) => key(a).localeCompare(key(b)) || byDate(a,b));
+    } else {
+      list.sort(byDate);
+      if (past) list = list.filter(c => !c.isPast).concat(list.filter(c => c.isPast).reverse());
+    }
+    return list;
+  }
+  function render(reset){
+    if (reset) shown = PAGE_SIZE;
+    const list = filtered();
+    const upcoming = list.filter(c => !c.isPast).length;
+    $("count").textContent = list.length
+      ? `${list.length} conference${list.length === 1 ? "" : "s"}${$("past").checked ? ` (${upcoming} upcoming)` : ""}${list.length > shown ? ` · showing ${shown}` : ""}`
+      : "";
+    if (!list.length){
+      $("list").innerHTML = `<div class="empty">No conferences match these filters.</div>`;
+      $("more").hidden = true;
+      return;
+    }
+    let html = "", lastGroup = "", pastHeader = false;
+    const grouped = $("sort").value === "date";
+    list.slice(0, shown).forEach(c => {
+      if (grouped && c.isPast && !pastHeader){
+        html += `<h2 class="month" style="font-size:1rem;color:var(--ink);margin-top:26px">Past conferences</h2>`;
+        pastHeader = true; lastGroup = "";
+      }
+      if (grouped){
+        const g = c.start ? `${MONTH_FULL[d(c.start).getUTCMonth()]} ${d(c.start).getUTCFullYear()}` : `${c.year || ""} – dates to be announced`;
+        if (g !== lastGroup){ html += `<div class="month">${esc(g)}</div>`; lastGroup = g; }
+      }
+      html += card(c);
+    });
+    $("list").innerHTML = html;
+    const rest = list.length - shown;
+    $("more").hidden = rest <= 0;
+    $("more").textContent = `Show ${Math.min(PAGE_SIZE, rest)} more (${rest} remaining)`;
+  }
+
+  // One event as an .ics file
+  const icsEsc = s => String(s || "").replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");
+  const ymd = s => s.replace(/-/g, "");
+  function downloadIcs(c){
+    const end = new Date(d(c.end || c.start).getTime() + 86400000).toISOString().slice(0,10);
+    const place = [c.city, c.country].filter(Boolean).join(", ") || c.format;
+    const desc = [c.organiser, c.abstract_deadline ? `Abstract deadline: ${c.abstract_deadline}` : "", c.notes, c.url].filter(Boolean).join("\n");
+    const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//AWS Toolbox//Conferences//EN","BEGIN:VEVENT",
+      `UID:${c.id}@aws-toolbox-conferences`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g,"").slice(0,15)}Z`,
+      `DTSTART;VALUE=DATE:${ymd(c.start)}`, `DTEND;VALUE=DATE:${ymd(end)}`,
+      `SUMMARY:${icsEsc(c.name)}`, `LOCATION:${icsEsc(place)}`, `DESCRIPTION:${icsEsc(desc)}`,
+      ...(safeUrl(c.url) ? [`URL:${c.url}`] : []), "END:VEVENT","END:VCALENDAR"].join("\r\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([ics], {type:"text/calendar"}));
+    a.download = c.name.replace(/[^\w\- ]+/g, "").slice(0, 60).trim() + ".ics";
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+  $("list").addEventListener("click", e => {
+    const b = e.target.closest("[data-ics]");
+    if (b){ const c = items.find(x => x.id === b.dataset.ics); if (c) downloadIcs(c); }
+  });
+
+  ["q","topic","region","format","open","past","sort"].forEach(id => $(id).addEventListener(id === "q" ? "input" : "change", () => render(true)));
+  $("more").addEventListener("click", () => { shown += PAGE_SIZE; render(false); });
+  render(true);
+})();
+</script>
+</body>
+</html>

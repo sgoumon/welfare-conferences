@@ -1,0 +1,114 @@
+{
+ "updated": "2026-12-01T20:24:45+00:00",
+ "today": "2026-12-01",
+ "update_frequency": "weekly, on Mondays",
+ "submit_url": "",
+ "sources": [
+  {
+   "name": "Starting list",
+   "home": "",
+   "status": "ok",
+   "count": 50,
+   "trial": false
+  }
+ ],
+ "conferences": [],
+ "attention": [
+  {
+   "type": "deadline soon",
+   "name": "SENTIENCE: Science, Ethics, Law",
+   "detail": "Abstract deadline in 10 day(s) (2026-12-11).",
+   "url": "https://www.lse.ac.uk/sentience/news/sentience-science-ethics-law-call-for-abstracts"
+  },
+  {
+   "type": "dates missing",
+   "name": "ECBB 2028 – European Conference for Behavioural Biology",
+   "detail": "Dates not announced yet in conferences.yaml.",
+   "url": ""
+  },
+  {
+   "type": "next edition",
+   "name": "AALAS National Meeting",
+   "detail": "Latest listed edition ended 2026-10-29. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://www.aalas.org/meeting/main"
+  },
+  {
+   "type": "next edition",
+   "name": "AWRN Annual Meeting",
+   "detail": "Latest listed edition ended 2026-09-18. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://awrn.co.uk/eventcategory/past-events/"
+  },
+  {
+   "type": "next edition",
+   "name": "Canine Science Conference",
+   "detail": "Latest listed edition ended 2026-06-06. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://www.caninesciencesociety.org/"
+  },
+  {
+   "type": "next edition",
+   "name": "ECPLF",
+   "detail": "Latest listed edition ended 2026-09-17. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://ecplf2026.com/"
+  },
+  {
+   "type": "next edition",
+   "name": "ISAE South-West Europe Regional Meeting",
+   "detail": "Latest listed edition ended 2026-06-19. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://benessereanimale.unimi.it/"
+  },
+  {
+   "type": "next edition",
+   "name": "ISAZ Conference",
+   "detail": "Latest listed edition ended 2026-07-03. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://isaz.net/"
+  },
+  {
+   "type": "next edition",
+   "name": "ISBE Congress",
+   "detail": "Latest listed edition ended 2026-07-24. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://en.unito.it/events/international-society-behavioral-ecology-isbe-congress"
+  },
+  {
+   "type": "next edition",
+   "name": "REEC UK & Ireland",
+   "detail": "Latest listed edition ended 2026-05-20. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://biaza.org.uk/events/detail/10th-uk-and-ireland-regional-environmental-enrichment-conference"
+  },
+  {
+   "type": "next edition",
+   "name": "RSPCA Focus on Severe Suffering",
+   "detail": "Latest listed edition ended 2026-11-23. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://nc3rs.org.uk/events/6th-rspca-uk-focus-severe-suffering-meeting"
+  },
+  {
+   "type": "next edition",
+   "name": "SLU Animal Welfare Science Symposium",
+   "detail": "Latest listed edition ended 2026-05-20. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://www.slu.se/en/departments/department-of-applied-animal-science-and-welfare/conferences/animal-welfare-science-symposium"
+  },
+  {
+   "type": "next edition",
+   "name": "Swiss Animal-Environmental Ethics Network Meeting",
+   "detail": "Latest listed edition ended 2026-11-05. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://www.unifr.ch/env/en/info/fifth-swiss-animal-environmental-ethics-network-meeting/"
+  },
+  {
+   "type": "next edition",
+   "name": "Swiss Fish Welfare Meeting",
+   "detail": "Latest listed edition ended 2026-06-08. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://www.fiwi.vetsuisse.unibe.ch/continued_education/swiss_fish_welfare_meeting_2026/index_eng.html"
+  },
+  {
+   "type": "next edition",
+   "name": "UFAW Conference",
+   "detail": "Latest listed edition ended 2026-06-25. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://www.scienceforanimalwelfare2026.org/"
+  },
+  {
+   "type": "next edition",
+   "name": "World's Poultry Congress",
+   "detail": "Latest listed edition ended 2026-07-17. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://wpsa.com/"
+  }
+ ]
+}
