@@ -1043,10 +1043,9 @@ def main() -> int:
             print(f"[{name}] {status}", file=sys.stderr)
         # keep events seen before (archive), current run overrides
         kept = dict(previous_by_source.get(name, {}))
-        for old in kept.values():
-            if "animals" not in old:
-                old["animals"], old["themes"] = assign_tags(old["name"], tag_rx, source.get("default_topics"))
-                old["topics"] = old["animals"] + old["themes"]
+        for old in kept.values():                      # re-tag, in case the tag lists changed
+            old["animals"], old["themes"] = assign_tags(old["name"], tag_rx, source.get("default_topics"))
+            old["topics"] = old["animals"] + old["themes"]
         for rec in found:
             old = kept.get(rec["id"])
             if old and old.get("first_seen"):
@@ -1078,7 +1077,7 @@ def main() -> int:
         "today": TODAY.isoformat(),
         "update_frequency": settings.get("update_frequency", "weekly"),
         "submit_url": settings.get("submit_url", ""),
-        "animal_labels": ANIMAL_LABELS + [ALL_SPECIES],
+        "animal_labels": ANIMAL_LABELS,
         "theme_labels": THEME_LABELS,
         "sources": [{"name": "Starting list", "home": "", "status": "ok", "count": len(curated), "trial": False}]
                    + statuses,
