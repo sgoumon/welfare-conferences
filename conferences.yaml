@@ -73,27 +73,25 @@ conferences:
     abstract_deadline: 2026-08-31
     topics: [Farm animals, General welfare science]
 
-  - name: 3rd Annual Behavior Management Symposium (AALAE)
+  - name: 3rd Annual Enrichment & Behavior Management Symposium (AALAE)
     series: AALAE Symposium
     organiser: American Association of Laboratory Animal Enrichment
     start: 2027-02-08
     end: 2027-02-10
     format: online
-    url: https://norecopa.no/meetings/meetings-calendar
+    url: https://www.aalae.org/enrichment-and-behavior-management-symposium/
     topics: [Laboratory animals, 3Rs, Behaviour & cognition]
-    notes: Link goes to the Norecopa calendar listing.
 
-  - name: EUSAAT Congress 2027
+  - name: EUSAAT 2027 – European Congress on Alternatives to Animal Testing
     series: EUSAAT Congress
     organiser: European Society for Alternatives to Animal Testing
     start: 2027-02-17
     end: 2027-02-19
-    city: Linz
+    city: Linz (University of Linz)
     country: Austria
     format: in person
-    url: https://norecopa.no/meetings/meetings-calendar
+    url: https://eusaat.eu/congress/welcome/
     topics: [Laboratory animals, 3Rs]
-    notes: European congress on the 3Rs and new approach methodologies. Link goes to the Norecopa calendar listing.
 
   - name: ETHO 2027 – Annual Meeting of the Ethological Society
     series: EthoGes Annual Meeting
