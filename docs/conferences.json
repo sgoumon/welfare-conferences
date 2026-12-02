@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:49:20+00:00",
+ "updated": "2026-12-02T22:32:40+00:00",
  "today": "2026-12-02",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
@@ -76,6 +76,7 @@
    "url": "https://wafl2024.eaap.org/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "General welfare science"
@@ -106,6 +107,7 @@
    "url": "https://biaza.org.uk/events/detail/10th-uk-and-ireland-regional-environmental-enrichment-conference",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Zoo & wild animals",
     "General welfare science"
@@ -136,6 +138,7 @@
    "url": "https://www.slu.se/en/departments/department-of-applied-animal-science-and-welfare/conferences/animal-welfare-science-symposium",
    "abstract_deadline": "2026-04-28",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "General welfare science"
@@ -166,6 +169,7 @@
    "url": "https://www.caninesciencesociety.org/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Companion animals",
     "Behaviour & cognition"
@@ -196,6 +200,7 @@
    "url": "https://www.fiwi.vetsuisse.unibe.ch/continued_education/swiss_fish_welfare_meeting_2026/index_eng.html",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Aquatic animals",
     "Laboratory animals",
@@ -228,6 +233,7 @@
    "url": "https://benessereanimale.unimi.it/",
    "abstract_deadline": "2026-05-23",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "General welfare science",
@@ -260,6 +266,7 @@
    "url": "https://www.scienceforanimalwelfare2026.org/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "General welfare science"
@@ -290,6 +297,7 @@
    "url": "https://www.aw-econ.org/community/conferences",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Policy, law & economics"
@@ -320,6 +328,7 @@
    "url": "https://isaz.net/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Companion animals",
     "Sentience & ethics"
@@ -350,6 +359,7 @@
    "url": "https://wpsa.com/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "General welfare science"
@@ -380,6 +390,7 @@
    "url": "https://www.animalbehaviorsociety.org/2026/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Behaviour & cognition"
@@ -410,6 +421,7 @@
    "url": "https://en.unito.it/events/international-society-behavioral-ecology-isbe-congress",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Zoo & wild animals",
     "Behaviour & cognition"
@@ -440,6 +452,7 @@
    "url": "https://isae2026delhi.in/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "General welfare science",
@@ -472,6 +485,7 @@
    "url": "https://www.equitationscience.com/2026-conference",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "Companion animals",
@@ -504,6 +518,7 @@
    "url": "https://www.aru.ac.uk/science-and-engineering/conferences-and-events/ecbb-2026",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Behaviour & cognition"
@@ -534,6 +549,7 @@
    "url": "https://meetings.eaap.org/",
    "abstract_deadline": "2026-03-01",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "Precision livestock & technology"
@@ -564,6 +580,7 @@
    "url": "https://ecplf2026.com/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "Precision livestock & technology"
@@ -594,6 +611,7 @@
    "url": "https://awrn.co.uk/eventcategory/past-events/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "General welfare science"
@@ -624,6 +642,7 @@
    "url": "https://www.aalas.org/meeting/main",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Laboratory animals",
     "3Rs"
@@ -654,6 +673,7 @@
    "url": "https://www.unifr.ch/env/en/info/fifth-swiss-animal-environmental-ethics-network-meeting/",
    "abstract_deadline": "2026-09-27",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Sentience & ethics"
@@ -684,6 +704,7 @@
    "url": "https://nc3rs.org.uk/events/6th-rspca-uk-focus-severe-suffering-meeting",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Laboratory animals",
     "3Rs"
@@ -714,6 +735,7 @@
    "url": "https://www.scaw.com/annual-winter-conference",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Laboratory animals",
     "3Rs"
@@ -744,6 +766,7 @@
    "url": "https://asabpsgbwinter.github.io/2026/",
    "abstract_deadline": "2026-08-15",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Behaviour & cognition"
@@ -774,6 +797,7 @@
    "url": "https://vet.ed.ac.uk/roslin/engineering-biology/training-events/events",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Laboratory animals",
     "Farm animals",
@@ -806,6 +830,7 @@
    "url": "https://eupahw.eu/scientific-conference",
    "abstract_deadline": "2026-08-31",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "General welfare science"
@@ -836,6 +861,7 @@
    "url": "https://norecopa.no/meetings/meetings-calendar",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Laboratory animals",
     "3Rs",
@@ -862,18 +888,19 @@
    "start": "2027-02-10",
    "end": "2027-02-11",
    "year": 2027,
-   "city": "Copenhagen",
+   "city": "Copenhagen (Crowne Plaza Copenhagen Towers)",
    "country": "Denmark",
    "format": "in person",
    "url": "https://pigresearchsummit.com/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": true,
    "topics": [
     "Farm animals",
     "General welfare science"
    ],
-   "notes": "Abstract submission has closed.",
-   "verify": true,
+   "notes": "",
+   "verify": false,
    "source": "Starting list",
    "origin": "curated",
    "animals": [
@@ -898,6 +925,7 @@
    "url": "https://norecopa.no/meetings/meetings-calendar",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Laboratory animals",
     "3Rs"
@@ -928,6 +956,7 @@
    "url": "https://plan.events.mpg.de/event/777/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Behaviour & cognition"
@@ -956,13 +985,14 @@
    "country": "",
    "format": "online",
    "url": "https://sciforum.net/event/iocan2027",
-   "abstract_deadline": "",
+   "abstract_deadline": "2026-11-20",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "General welfare science"
    ],
-   "notes": "Abstract submission has closed.",
+   "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
@@ -988,6 +1018,7 @@
    "url": "https://www.asab.org/conferences-events/2027/4/7/asab-spring-2027",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Behaviour & cognition"
@@ -1018,6 +1049,7 @@
    "url": "https://www.measuringbehavior.org/",
    "abstract_deadline": "2026-11-06",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Behaviour & cognition",
@@ -1050,6 +1082,7 @@
    "url": "https://www.uu.nl/en/events/censas-10th-anniversary-conference",
    "abstract_deadline": "2026-10-19",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Sentience & ethics",
@@ -1082,6 +1115,7 @@
    "url": "https://www.esphm2027.org/",
    "abstract_deadline": "2026-12-07",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "General welfare science"
@@ -1112,6 +1146,7 @@
    "url": "https://www.lse.ac.uk/sentience/news/sentience-science-ethics-law-call-for-abstracts",
    "abstract_deadline": "2026-12-11",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Sentience & ethics",
@@ -1144,6 +1179,7 @@
    "url": "https://iipa.uga.edu/precision-livestock-farming-conference/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "Precision livestock & technology"
@@ -1174,6 +1210,7 @@
    "url": "https://espw2027.com/",
    "abstract_deadline": "2026-11-02",
    "registration_deadline": "2027-03-12",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "General welfare science"
@@ -1204,6 +1241,7 @@
    "url": "https://felasa.eu/announcements/id/72/t/felasa-2027-congress-call-for-session-proposals-until-30jun26/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Laboratory animals",
     "3Rs"
@@ -1234,6 +1272,7 @@
    "url": "https://ai4as.eaap.org/",
    "abstract_deadline": "2027-01-29",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "Precision livestock & technology"
@@ -1264,6 +1303,7 @@
    "url": "https://www.tse-fr.eu/animal-welfare-economics-conference-2027",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Policy, law & economics"
@@ -1294,6 +1334,7 @@
    "url": "https://scienceforanimalwelfare.org/event/science-for-animal-welfare-2027/",
    "abstract_deadline": "2027-02-28",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "General welfare science"
@@ -1324,6 +1365,7 @@
    "url": "https://pigscience.eaap.org/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "General welfare science"
@@ -1354,6 +1396,7 @@
    "url": "https://www.wafl2027bcn.org/",
    "abstract_deadline": "2027-02-01",
    "registration_deadline": "2027-05-01",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "General welfare science"
@@ -1384,6 +1427,7 @@
    "url": "https://www.animalbehaviorsociety.org/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Behaviour & cognition"
@@ -1414,6 +1458,7 @@
    "url": "https://www.equitationscience.com/2027-conference",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "Companion animals",
@@ -1446,6 +1491,7 @@
    "url": "https://www.vetmeduni.ac.at/isae2027",
    "abstract_deadline": "2027-02-15",
    "registration_deadline": "2027-05-07",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "General welfare science",
@@ -1478,6 +1524,7 @@
    "url": "",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Laboratory animals",
     "3Rs"
@@ -1508,6 +1555,7 @@
    "url": "https://meetings.eaap.org/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "Farm animals",
     "Precision livestock & technology"
@@ -1538,6 +1586,7 @@
    "url": "https://behaviour2027.eventsairsite.com/",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Behaviour & cognition"
@@ -1568,6 +1617,7 @@
    "url": "",
    "abstract_deadline": "",
    "registration_deadline": "",
+   "abstracts_closed": false,
    "topics": [
     "All species",
     "Behaviour & cognition"

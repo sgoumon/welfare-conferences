@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:49:20+00:00",
+ "updated": "2026-12-02T22:32:40+00:00",
  "today": "2026-12-02",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
@@ -968,12 +968,6 @@
   },
   {
    "type": "possible deadline",
-   "name": "IOCAN 2027 – 5th International Online Conference on Animals",
-   "detail": "The website seems to give an abstract deadline of 20 Dec 2026 (“The abstract acceptance notification will be sent by 20 December 2026. Early Bird Registration remains open until 22 January 2027.”). If right, add `abstract_deadline: 2026-12-20` in conferences.yaml; if wrong, add `deadline_check: false` there.",
-   "url": "https://sciforum.net/event/iocan2027"
-  },
-  {
-   "type": "possible deadline",
    "name": "Animal Behavior Society Annual Meeting 2027",
    "detail": "The website seems to give an abstract deadline of 22 Mar 2027 (“Deadline March 22, 2027 by 11:59 pm ET”). If right, add `abstract_deadline: 2027-03-22` in conferences.yaml; if wrong, add `deadline_check: false` there.",
    "url": "https://www.animalbehaviorsociety.org/2027/abstracts.php"
@@ -1007,12 +1001,6 @@
    "name": "78th EAAP Annual Meeting",
    "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
    "url": "https://meetings.eaap.org/"
-  },
-  {
-   "type": "check details",
-   "name": "Pig Research Summit 2027",
-   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
-   "url": "https://pigresearchsummit.com/"
   },
   {
    "type": "check details",
