@@ -15,7 +15,7 @@
   .fresh b{color:var(--ink);font-weight:600}
   .stale{margin:12px 0 0;padding:9px 12px;border-radius:8px;background:var(--warn-soft);color:var(--warn);font-size:.9rem}
   .review{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:var(--warn-soft);color:var(--warn);font-size:.9rem}
-  .controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:8px;margin:18px 0 8px}
+  .controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:8px;margin:18px 0 8px}
   .controls input,.controls select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
   .controls input:focus,.controls select:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
   .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;color:var(--muted);font-size:.9rem;margin-bottom:10px}
@@ -68,6 +68,7 @@
   .toprow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
   @media (max-width:700px){
     .controls{grid-template-columns:1fr 1fr}
+    .bar select{max-width:100%}
     .controls .q{grid-column:1 / -1}
     .conf{grid-template-columns:64px 1fr}
     .dl{grid-row:auto;grid-column:2;text-align:left}
@@ -98,6 +99,7 @@
     <input class="q" id="q" type="search" placeholder="Search name, organiser, city…" aria-label="Search">
     <select id="topic" aria-label="Topic"><option value="">All topics</option></select>
     <select id="region" aria-label="Region"><option value="">All regions</option></select>
+    <select id="year" aria-label="Year"><option value="">All years</option></select>
     <select id="format" aria-label="Format">
       <option value="">Any format</option>
       <option value="in person">In person</option>
@@ -107,7 +109,14 @@
   </div>
   <div class="bar">
     <div class="opts">
-      <label><input type="checkbox" id="open"> Abstract submission still open</label>
+      <label>Abstract submission
+        <select id="abstract">
+          <option value="">Any</option>
+          <option value="open">Still open</option>
+          <option value="open_or_unknown">Still open or deadline not listed yet</option>
+          <option value="unknown">Deadline not listed yet</option>
+        </select>
+      </label>
       <label><input type="checkbox" id="past"> Show past conferences</label>
     </div>
     <label>Sort by
@@ -190,12 +199,14 @@
   const items = (data.conferences || []).map(c => ({
     ...c,
     isPast: c.end ? d(c.end) < today : (c.year && c.year < today.getUTCFullYear()),
+    yr: c.start ? c.start.slice(0,4) : String(c.year || ""),
     text: [c.name, c.series, c.organiser, c.city, c.country, c.notes, (c.topics||[]).join(" ")].join(" ").toLowerCase()
   }));
 
   // Filters
   const uniq = arr => [...new Set(arr.filter(Boolean))].sort((a,b) => a.localeCompare(b));
   uniq(items.flatMap(c => c.topics || [])).forEach(t => $("topic").insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`));
+  [...new Set(items.map(c => c.yr).filter(Boolean))].sort().forEach(y => $("year").insertAdjacentHTML("beforeend", `<option>${y}</option>`));
   uniq(items.map(c => c.region)).forEach(r => $("region").insertAdjacentHTML("beforeend", `<option>${esc(r)}</option>`));
 
   function dateBadge(c){
@@ -209,7 +220,7 @@
   }
   function deadline(c){
     if (!c.abstract_deadline){
-      return c.isPast ? "" : `<div class="dl none"><b>Abstract deadline</b><small>not listed</small></div>`;
+      return c.isPast ? "" : `<div class="dl none"><b>Abstract deadline</b><small>not listed yet</small></div>`;
     }
     const n = daysUntil(c.abstract_deadline);
     if (n < 0) return `<div class="dl closed"><b>Abstracts closed</b><small>${esc(fmtDate(c.abstract_deadline))}</small></div>`;
@@ -222,7 +233,7 @@
     const place = [c.city, c.country].filter(Boolean).join(", ");
     const meta = [c.organiser && `<span>${esc(c.organiser)}</span>`, place && `<span>${esc(place)}</span>`].filter(Boolean).join("");
     const reg = c.registration_deadline && daysUntil(c.registration_deadline) >= 0 ? `Registration deadline ${fmtDate(c.registration_deadline)}. ` : "";
-    const note = (reg || c.notes || c.verify) ? `<div class="note">${esc(reg)}${esc(c.notes || "")}${c.verify ? ' <span class="check">Details from a secondary source – please check.</span>' : ""}</div>` : "";
+    const note = (reg || c.notes || (c.verify && review)) ? `<div class="note">${esc(reg)}${esc(c.notes || "")}${c.verify && review ? ' <span class="check">Details from a secondary source – please check.</span>' : ""}</div>` : "";
     const tags = `<div class="tags"><span class="tag fmt">${esc(c.format || "in person")}</span>${(c.topics || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>`;
     const src = c.origin === "auto" ? `<span class="src">Found on ${safeUrl(c.source_url) ? `<a href="${esc(c.source_url)}" target="_blank" rel="noopener">${esc(c.source)}</a>` : esc(c.source)}</span>` : "";
     const cal = c.start ? `<button type="button" data-ics="${esc(c.id)}">Add to calendar</button>` : "";
@@ -239,13 +250,17 @@
   function filtered(){
     const q = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const topic = $("topic").value, region = $("region").value, fmt = $("format").value;
-    const openOnly = $("open").checked, past = $("past").checked;
+    const abs = $("abstract").value, year = $("year").value;
+    const past = $("past").checked || !!year;      // choosing a year shows all of that year, past included
+    const isOpen = c => c.abstract_deadline && daysUntil(c.abstract_deadline) >= 0;
     let list = items.filter(c =>
       (past || !c.isPast) &&
       (!topic || (c.topics || []).includes(topic)) &&
       (!region || c.region === region) &&
       (!fmt || c.format === fmt) &&
-      (!openOnly || (c.abstract_deadline && daysUntil(c.abstract_deadline) >= 0)) &&
+      (!year || c.yr === year) &&
+      (!abs || (abs === "open" && isOpen(c)) || (abs === "unknown" && !c.abstract_deadline) ||
+               (abs === "open_or_unknown" && (isOpen(c) || !c.abstract_deadline))) &&
       q.every(w => c.text.includes(w)));
     const byDate = (a,b) => (a.start || `${a.year||9999}-12-31`).localeCompare(b.start || `${b.year||9999}-12-31`) || a.name.localeCompare(b.name);
     if ($("sort").value === "deadline"){
@@ -253,7 +268,7 @@
       list.sort((a,b) => key(a).localeCompare(key(b)) || byDate(a,b));
     } else {
       list.sort(byDate);
-      if (past) list = list.filter(c => !c.isPast).concat(list.filter(c => c.isPast).reverse());
+      if (past && !year) list = list.filter(c => !c.isPast).concat(list.filter(c => c.isPast).reverse());
     }
     return list;
   }
@@ -262,7 +277,7 @@
     const list = filtered();
     const upcoming = list.filter(c => !c.isPast).length;
     $("count").textContent = list.length
-      ? `${list.length} conference${list.length === 1 ? "" : "s"}${$("past").checked ? ` (${upcoming} upcoming)` : ""}${list.length > shown ? ` · showing ${shown}` : ""}`
+      ? `${list.length} conference${list.length === 1 ? "" : "s"}${($("past").checked || $("year").value) && upcoming !== list.length ? ` (${upcoming} upcoming)` : ""}${list.length > shown ? ` · showing ${shown}` : ""}`
       : "";
     if (!list.length){
       $("list").innerHTML = `<div class="empty">No conferences match these filters.</div>`;
@@ -272,7 +287,7 @@
     let html = "", lastGroup = "", pastHeader = false;
     const grouped = $("sort").value === "date";
     list.slice(0, shown).forEach(c => {
-      if (grouped && c.isPast && !pastHeader){
+      if (grouped && c.isPast && !pastHeader && !$("year").value){
         html += `<h2 class="month" style="font-size:1rem;color:var(--ink);margin-top:26px">Past conferences</h2>`;
         pastHeader = true; lastGroup = "";
       }
@@ -310,7 +325,7 @@
     if (b){ const c = items.find(x => x.id === b.dataset.ics); if (c) downloadIcs(c); }
   });
 
-  ["q","topic","region","format","open","past","sort"].forEach(id => $(id).addEventListener(id === "q" ? "input" : "change", () => render(true)));
+  ["q","topic","region","year","format","abstract","past","sort"].forEach(id => $(id).addEventListener(id === "q" ? "input" : "change", () => render(true)));
   $("more").addEventListener("click", () => { shown += PAGE_SIZE; render(false); });
   render(true);
 })();
