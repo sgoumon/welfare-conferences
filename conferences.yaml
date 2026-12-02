@@ -11,6 +11,7 @@
 #   url                   – official page
 #   abstract_deadline     – YYYY-MM-DD (leave out if unknown)
 #   registration_deadline – YYYY-MM-DD, early-bird or final, say which in notes
+#   abstracts_closed: true – submission has closed but the deadline date isn't known
 #   topics                – animal and theme tags from sources.yaml (animals:, themes:), mixed in one list;
 #                           leave out the animal category for conferences covering all categories
 #   notes                 – short free text shown on the page
@@ -112,8 +113,8 @@ conferences:
     end: 2027-03-24
     format: online
     url: https://sciforum.net/event/iocan2027
+    abstract_deadline: 2026-11-20
     topics: [General welfare science]
-    notes: Abstract submission has closed.
 
   - name: CenSAS 10th Anniversary Conference
     series: CenSAS Conference
@@ -266,13 +267,12 @@ conferences:
     series: Pig Research Summit
     start: 2027-02-10
     end: 2027-02-11
-    city: Copenhagen
+    city: Copenhagen (Crowne Plaza Copenhagen Towers)
     country: Denmark
     format: in person
     url: https://pigresearchsummit.com/
+    abstracts_closed: true
     topics: [Farm animals]
-    verify: true
-    notes: Abstract submission has closed.
 
   - name: ASAB Spring Conference 2027
     series: ASAB Spring
