@@ -1,17 +1,14 @@
 {
- "updated": "2026-12-02T21:30:13+00:00",
+ "updated": "2026-12-02T21:49:20+00:00",
  "today": "2026-12-02",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
  "animal_labels": [
   "Farm animals",
-  "Poultry",
   "Aquatic animals",
   "Laboratory animals",
   "Companion animals",
-  "Horses",
-  "Zoo & wild animals",
-  "All species"
+  "Zoo & wild animals"
  ],
  "theme_labels": [
   "General welfare science",
