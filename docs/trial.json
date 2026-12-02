@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:41:08+00:00",
+ "updated": "2026-12-02T20:55:02+00:00",
  "today": "2026-12-02",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
@@ -740,6 +740,72 @@
    "type": "dates missing",
    "name": "ECBB 2028 – European Conference for Behavioural Biology",
    "detail": "Dates not announced yet in conferences.yaml.",
+   "url": ""
+  },
+  {
+   "type": "check details",
+   "name": "WC14 – 14th World Congress on Alternatives and Animal Use in the Life Sciences",
+   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
+   "url": ""
+  },
+  {
+   "type": "check details",
+   "name": "78th EAAP Annual Meeting",
+   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
+   "url": "https://meetings.eaap.org/"
+  },
+  {
+   "type": "check details",
+   "name": "Pig Research Summit 2027",
+   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
+   "url": "https://pigresearchsummit.com/"
+  },
+  {
+   "type": "check details",
+   "name": "ASAB Spring Conference 2027",
+   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
+   "url": "https://www.asab.org/conferences-events/2027/4/7/asab-spring-2027"
+  },
+  {
+   "type": "check details",
+   "name": "Measuring Behavior 2027",
+   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
+   "url": "https://www.measuringbehavior.org/"
+  },
+  {
+   "type": "check details",
+   "name": "ESPHM 2027 – European Symposium of Porcine Health Management",
+   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
+   "url": "https://www.esphm2027.org/"
+  },
+  {
+   "type": "check details",
+   "name": "AI4AS 2027 – Artificial Intelligence for Animal Science",
+   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
+   "url": "https://ai4as.eaap.org/"
+  },
+  {
+   "type": "check details",
+   "name": "EAAP International Pig Science Forum",
+   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
+   "url": "https://eaap.org/eaap-event/eaap-international-pig-science-forum/"
+  },
+  {
+   "type": "check details",
+   "name": "10th International Conference on the Welfare Assessment of Animals at Farm Level (WAFL 2027)",
+   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
+   "url": "https://www.wafl2027bcn.org/"
+  },
+  {
+   "type": "check details",
+   "name": "Behaviour 2027 – International Ethological Congress (ASAB Summer)",
+   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
+   "url": "https://behaviour2027.eventsairsite.com/"
+  },
+  {
+   "type": "check details",
+   "name": "ECBB 2028 – European Conference for Behavioural Biology",
+   "detail": "Details come from a secondary source. Check them on the official site, then delete `verify: true` in conferences.yaml.",
    "url": ""
   },
   {
