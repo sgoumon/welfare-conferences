@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Animal welfare science conferences
 BEGIN:VEVENT
 UID:00b61b0237@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20240830
 DTEND;VALUE=DATE:20240901
 SUMMARY:9th International Conference on the Welfare Assessment of Animals 
@@ -18,7 +18,7 @@ URL:https://wafl2024.eaap.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:127d8bafe7@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260518
 DTEND;VALUE=DATE:20260521
 SUMMARY:10th UK & Ireland Regional Environmental Enrichment Conference (RE
@@ -31,7 +31,7 @@ URL:https://biaza.org.uk/events/detail/10th-uk-and-ireland-regional-enviro
 END:VEVENT
 BEGIN:VEVENT
 UID:2b89b1f343@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260521
 SUMMARY:9th Animal Welfare Science Symposium
@@ -44,7 +44,7 @@ URL:https://www.slu.se/en/departments/department-of-applied-animal-science
 END:VEVENT
 BEGIN:VEVENT
 UID:a78720492e@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260604
 DTEND;VALUE=DATE:20260607
 SUMMARY:Canine Science Conference 2026
@@ -54,7 +54,7 @@ URL:https://www.caninesciencesociety.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:dc2b064de5@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260608
 DTEND;VALUE=DATE:20260609
 SUMMARY:Swiss Fish Welfare Meeting 2026
@@ -67,7 +67,7 @@ URL:https://www.fiwi.vetsuisse.unibe.ch/continued_education/swiss_fish_wel
 END:VEVENT
 BEGIN:VEVENT
 UID:1d0e1f95da@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260620
 SUMMARY:ISAE South-West Europe Regional Meeting 2026
@@ -78,7 +78,7 @@ URL:https://benessereanimale.unimi.it/
 END:VEVENT
 BEGIN:VEVENT
 UID:64c9a0de54@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260626
 SUMMARY:UFAW Centenary Conference 2026
@@ -89,7 +89,7 @@ URL:https://www.scienceforanimalwelfare2026.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:8fab95f2fb@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260701
 SUMMARY:Animal Welfare Economics Conference 2026
@@ -100,7 +100,7 @@ URL:https://www.aw-econ.org/community/conferences
 END:VEVENT
 BEGIN:VEVENT
 UID:5b48495b20@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260704
 SUMMARY:35th International Society for Anthrozoology Conference
@@ -110,7 +110,7 @@ URL:https://isaz.net/
 END:VEVENT
 BEGIN:VEVENT
 UID:7c8662cd72@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260713
 DTEND;VALUE=DATE:20260718
 SUMMARY:World's Poultry Congress 2026
@@ -120,7 +120,7 @@ URL:https://wpsa.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:3752e9fec0@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260719
 SUMMARY:Animal Behavior Society Annual Meeting 2026
@@ -131,7 +131,7 @@ URL:https://www.animalbehaviorsociety.org/2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:a80af59600@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260725
 SUMMARY:ISBE 2026 Congress
@@ -143,7 +143,7 @@ URL:https://en.unito.it/events/international-society-behavioral-ecology-is
 END:VEVENT
 BEGIN:VEVENT
 UID:97b9517f19@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260815
 SUMMARY:59th ISAE International Congress
@@ -154,7 +154,7 @@ URL:https://isae2026delhi.in/
 END:VEVENT
 BEGIN:VEVENT
 UID:1273feafac@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260814
 SUMMARY:21st ISES Conference – The Nature of Horses
@@ -165,7 +165,7 @@ URL:https://www.equitationscience.com/2026-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:432f2c6701@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260905
 SUMMARY:ECBB 2026 – European Conference for Behavioural Biology (ASAB Su
@@ -179,7 +179,7 @@ URL:https://www.aru.ac.uk/science-and-engineering/conferences-and-events/e
 END:VEVENT
 BEGIN:VEVENT
 UID:64e2b33dd4@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260912
 SUMMARY:77th EAAP Annual Meeting
@@ -190,7 +190,7 @@ URL:https://meetings.eaap.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:5ff9c0338c@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260918
 SUMMARY:12th European Conference on Precision Livestock Farming (ECPLF 202
@@ -202,7 +202,7 @@ URL:https://ecplf2026.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:f56763a5b8@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260919
 SUMMARY:AWRN at 10: Learning from the Past\, Shaping the Future (10th AWRN
@@ -214,7 +214,7 @@ URL:https://awrn.co.uk/eventcategory/past-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:802c668db7@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261030
 SUMMARY:AALAS National Meeting 2026
@@ -225,7 +225,7 @@ URL:https://www.aalas.org/meeting/main
 END:VEVENT
 BEGIN:VEVENT
 UID:140b2675c1@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:5th Swiss Animal-Environmental Ethics Network Meeting
@@ -238,7 +238,7 @@ URL:https://www.unifr.ch/env/en/info/fifth-swiss-animal-environmental-ethi
 END:VEVENT
 BEGIN:VEVENT
 UID:fa822543bc@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:6th RSPCA UK Focus on Severe Suffering meeting
@@ -250,7 +250,7 @@ URL:https://nc3rs.org.uk/events/6th-rspca-uk-focus-severe-suffering-meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:26b2aed593@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261209
 SUMMARY:SCAW Annual Winter Conference 2026
@@ -261,7 +261,7 @@ URL:https://www.scaw.com/annual-winter-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:58734edb9a@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261211
 SUMMARY:ASAB & PSGB Winter Conference 2026 – Social Learning and Culture
@@ -273,7 +273,7 @@ URL:https://asabpsgbwinter.github.io/2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:5e025afa6f@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261217
 SUMMARY:LARN 2026 – Large Animal Research Network Conference
@@ -284,7 +284,7 @@ URL:https://vet.ed.ac.uk/roslin/engineering-biology/training-events/events
 END:VEVENT
 BEGIN:VEVENT
 UID:206ef05929@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270123
 SUMMARY:1st Scientific Conference on Animal Health & Welfare (EUP AH&W)
@@ -294,20 +294,19 @@ DESCRIPTION:European Partnership on Animal Health & Welfare\nAbstract dead
 URL:https://eupahw.eu/scientific-conference
 END:VEVENT
 BEGIN:VEVENT
-UID:fd74ef60f3@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+UID:7e574b4f7c@aws-toolbox-conferences
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270211
-SUMMARY:3rd Annual Behavior Management Symposium (AALAE)
+SUMMARY:3rd Annual Enrichment & Behavior Management Symposium (AALAE)
 LOCATION:Online
-DESCRIPTION:American Association of Laboratory Animal Enrichment\nLink goe
- s to the Norecopa calendar listing.\nhttps://norecopa.no/meetings/meetings
- -calendar
-URL:https://norecopa.no/meetings/meetings-calendar
+DESCRIPTION:American Association of Laboratory Animal Enrichment\nhttps://
+ www.aalae.org/enrichment-and-behavior-management-symposium/
+URL:https://www.aalae.org/enrichment-and-behavior-management-symposium/
 END:VEVENT
 BEGIN:VEVENT
 UID:adfde4a35b@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270212
 SUMMARY:Pig Research Summit 2027
@@ -316,20 +315,20 @@ DESCRIPTION:https://pigresearchsummit.com/
 URL:https://pigresearchsummit.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:5408965f37@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+UID:7d1b82fec7@aws-toolbox-conferences
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220
-SUMMARY:EUSAAT Congress 2027
-LOCATION:Linz\, Austria
-DESCRIPTION:European Society for Alternatives to Animal Testing\nEuropean 
- congress on the 3Rs and new approach methodologies. Link goes to the Norec
- opa calendar listing.\nhttps://norecopa.no/meetings/meetings-calendar
-URL:https://norecopa.no/meetings/meetings-calendar
+SUMMARY:EUSAAT 2027 – European Congress on Alternatives to Animal Testin
+ g
+LOCATION:Linz (University of Linz)\, Austria
+DESCRIPTION:European Society for Alternatives to Animal Testing\nhttps://e
+ usaat.eu/congress/welcome/
+URL:https://eusaat.eu/congress/welcome/
 END:VEVENT
 BEGIN:VEVENT
 UID:703f07397d@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270228
 SUMMARY:ETHO 2027 – Annual Meeting of the Ethological Society
@@ -340,7 +339,7 @@ URL:https://plan.events.mpg.de/event/777/
 END:VEVENT
 BEGIN:VEVENT
 UID:035e39fa06@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270325
 SUMMARY:IOCAN 2027 – 5th International Online Conference on Animals
@@ -351,7 +350,7 @@ URL:https://sciforum.net/event/iocan2027
 END:VEVENT
 BEGIN:VEVENT
 UID:92aed5d3cd@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270410
 SUMMARY:ASAB Spring Conference 2027
@@ -363,7 +362,7 @@ URL:https://www.asab.org/conferences-events/2027/4/7/asab-spring-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:6e95eb52ca@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270501
 SUMMARY:Measuring Behavior 2027
@@ -374,7 +373,7 @@ URL:https://www.measuringbehavior.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:5784005085@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270514
 SUMMARY:CenSAS 10th Anniversary Conference
@@ -387,7 +386,7 @@ URL:https://www.uu.nl/en/events/censas-10th-anniversary-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:7301c08bf7@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270515
 SUMMARY:ESPHM 2027 – European Symposium of Porcine Health Management
@@ -397,7 +396,7 @@ URL:https://www.esphm2027.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:659548803f@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270519
 SUMMARY:SENTIENCE: Science\, Ethics\, Law
@@ -410,7 +409,7 @@ URL:https://www.lse.ac.uk/sentience/news/sentience-science-ethics-law-call
 END:VEVENT
 BEGIN:VEVENT
 UID:83fd8c961a@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270528
 SUMMARY:4th U.S. Precision Livestock Farming Conference
@@ -421,7 +420,7 @@ URL:https://iipa.uga.edu/precision-livestock-farming-conference/
 END:VEVENT
 BEGIN:VEVENT
 UID:9e7b490547@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270604
 SUMMARY:XII European Symposium on Poultry Welfare
@@ -433,7 +432,7 @@ URL:https://espw2027.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:44f8e2329e@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270611
 SUMMARY:17th FELASA Congress – Innovation\, Ethics\, and the 3Rs in a Ch
@@ -447,7 +446,7 @@ URL:https://felasa.eu/announcements/id/72/t/felasa-2027-congress-call-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:83db95ae7e@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270610
 SUMMARY:AI4AS 2027 – Artificial Intelligence for Animal Science
@@ -458,7 +457,7 @@ URL:https://ai4as.eaap.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:73b791c4d4@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270612
 SUMMARY:Animal Welfare Economics Conference 2027
@@ -469,7 +468,7 @@ URL:https://www.tse-fr.eu/animal-welfare-economics-conference-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:eca6d6b612@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270618
 SUMMARY:Science for Animal Welfare 2027
@@ -482,7 +481,7 @@ URL:https://scienceforanimalwelfare.org/event/science-for-animal-welfare-2
 END:VEVENT
 BEGIN:VEVENT
 UID:af1c769858@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270626
 SUMMARY:EAAP International Pig Science Forum
@@ -493,7 +492,7 @@ URL:https://pigscience.eaap.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:54f989c9f3@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270703
 SUMMARY:10th International Conference on the Welfare Assessment of Animals
@@ -505,7 +504,7 @@ URL:https://www.wafl2027bcn.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:7f20f1b61f@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270719
 SUMMARY:Animal Behavior Society Annual Meeting 2027
@@ -516,7 +515,7 @@ URL:https://www.animalbehaviorsociety.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ab165eb0ae@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270717
 SUMMARY:ISES 2027 – Tradition in Transition: Science Guiding Equestrian 
@@ -530,7 +529,7 @@ URL:https://www.equitationscience.com/2027-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:317d357d81@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270807
 SUMMARY:60th ISAE International Congress
@@ -543,7 +542,7 @@ URL:https://www.vetmeduni.ac.at/isae2027
 END:VEVENT
 BEGIN:VEVENT
 UID:aa2cd1d68e@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270820
 SUMMARY:WC14 – 14th World Congress on Alternatives and Animal Use in the
@@ -554,7 +553,7 @@ DESCRIPTION:Alternatives Congress Trust\nDates from a February 2025 press
 END:VEVENT
 BEGIN:VEVENT
 UID:840d6ea39e@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828
 SUMMARY:78th EAAP Annual Meeting
@@ -566,7 +565,7 @@ URL:https://meetings.eaap.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:6644073330@aws-toolbox-conferences
-DTSTAMP:20261202T223452Z
+DTSTAMP:20261202T224308Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828
 SUMMARY:Behaviour 2027 – International Ethological Congress (ASAB Summer

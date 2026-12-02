@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:32:40+00:00",
+ "updated": "2026-12-02T22:40:49+00:00",
  "today": "2026-12-02",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
@@ -849,7 +849,7 @@
    "id": "206ef05929"
   },
   {
-   "name": "3rd Annual Behavior Management Symposium (AALAE)",
+   "name": "3rd Annual Enrichment & Behavior Management Symposium (AALAE)",
    "series": "AALAE Symposium",
    "organiser": "American Association of Laboratory Animal Enrichment",
    "start": "2027-02-08",
@@ -858,7 +858,7 @@
    "city": "",
    "country": "",
    "format": "online",
-   "url": "https://norecopa.no/meetings/meetings-calendar",
+   "url": "https://www.aalae.org/enrichment-and-behavior-management-symposium/",
    "abstract_deadline": "",
    "registration_deadline": "",
    "abstracts_closed": false,
@@ -867,7 +867,7 @@
     "3Rs",
     "Behaviour & cognition"
    ],
-   "notes": "Link goes to the Norecopa calendar listing.",
+   "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
@@ -879,7 +879,7 @@
     "Behaviour & cognition"
    ],
    "region": "Online",
-   "id": "fd74ef60f3"
+   "id": "7e574b4f7c"
   },
   {
    "name": "Pig Research Summit 2027",
@@ -913,16 +913,16 @@
    "id": "adfde4a35b"
   },
   {
-   "name": "EUSAAT Congress 2027",
+   "name": "EUSAAT 2027 – European Congress on Alternatives to Animal Testing",
    "series": "EUSAAT Congress",
    "organiser": "European Society for Alternatives to Animal Testing",
    "start": "2027-02-17",
    "end": "2027-02-19",
    "year": 2027,
-   "city": "Linz",
+   "city": "Linz (University of Linz)",
    "country": "Austria",
    "format": "in person",
-   "url": "https://norecopa.no/meetings/meetings-calendar",
+   "url": "https://eusaat.eu/congress/welcome/",
    "abstract_deadline": "",
    "registration_deadline": "",
    "abstracts_closed": false,
@@ -930,7 +930,7 @@
     "Laboratory animals",
     "3Rs"
    ],
-   "notes": "European congress on the 3Rs and new approach methodologies. Link goes to the Norecopa calendar listing.",
+   "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
@@ -941,7 +941,7 @@
     "3Rs"
    ],
    "region": "Europe",
-   "id": "5408965f37"
+   "id": "7d1b82fec7"
   },
   {
    "name": "ETHO 2027 – Annual Meeting of the Ethological Society",
