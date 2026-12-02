@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: update-conferences
@@ -32,3 +33,15 @@ jobs:
           git add docs/*.json docs/*.ics
           git diff --cached --quiet || git commit -m "Update conferences"
           git push
+      - name: Weekly reminder (GitHub issue, emailed to you)
+        if: hashFiles('review_notice.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          title="Conference directory: review needed"
+          number=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file review_notice.md
+          else
+            gh issue create --title "$title" --body-file review_notice.md --assignee "${{ github.repository_owner }}"
+          fi
