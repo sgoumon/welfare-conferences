@@ -606,6 +606,7 @@ def curated_records(conf: dict) -> list:
             "url": c.get("url", ""),
             "abstract_deadline": iso(c.get("abstract_deadline")),
             "registration_deadline": iso(c.get("registration_deadline")),
+            "abstracts_closed": bool(c.get("abstracts_closed")),
             "topics": list(c.get("topics") or []),
             "notes": c.get("notes", ""),
             "verify": bool(c.get("verify")),
