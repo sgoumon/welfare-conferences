@@ -131,8 +131,7 @@
   <button class="more" id="more" hidden></button>
 
   <footer>
-    <p>Sources: <span id="sources">–</span>.</p>
-    <p>Calendar feed: copy the link of “Add all to my calendar” and paste it into Outlook or Google Calendar as an internet calendar to receive updates automatically.</p>
+    <p id="sourcesline" hidden>Sources: <span id="sources">–</span>.</p>
     <p id="updated"></p>
   </footer>
 </div>
@@ -182,7 +181,8 @@
   if (safeUrl(data.submit_url) && !review){ $("suggest").href = data.submit_url; $("suggest").hidden = false; }
   if (review) $("subscribe").hidden = true;
 
-  // Footer: sources
+  // Footer: sources (review page only)
+  if (review) $("sourcesline").hidden = false;
   $("sources").innerHTML = (data.sources || []).filter(s => !s.trial || review).map(s => {
     const name = safeUrl(s.home) ? `<a href="${esc(s.home)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name);
     const bad = s.status && s.status !== "ok" ? ` <span class="check">(${esc(s.status.startsWith("failed") ? "temporarily unavailable" : s.status)})</span>` : "";
