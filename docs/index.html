@@ -15,12 +15,14 @@
   .fresh b{color:var(--ink);font-weight:600}
   .stale{margin:12px 0 0;padding:9px 12px;border-radius:8px;background:var(--warn-soft);color:var(--warn);font-size:.9rem}
   .review{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:var(--warn-soft);color:var(--warn);font-size:.9rem}
-  .controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:8px;margin:18px 0 8px}
+  .controls{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:18px 0 8px}
+  .controls .q{grid-column:1 / -1}
   .controls input,.controls select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
   .controls input:focus,.controls select:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
   .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;color:var(--muted);font-size:.9rem;margin-bottom:10px}
   .bar .opts{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
   .bar label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+  .bar label[hidden]{display:none}
   .bar select{border:1px solid var(--line);border-radius:6px;padding:3px 6px;font:inherit;background:#fff}
   .month{margin:18px 0 6px;font-size:.82rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
   .list{display:flex;flex-direction:column;gap:10px}
@@ -41,6 +43,7 @@
   .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
   .tag{font-size:.78rem;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--muted);border:1px solid var(--line)}
   .tag.fmt{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+  .tag.animal{background:#fff;color:var(--ink);border-color:#b9c7bf}
   .dl{grid-row:1 / span 3;grid-column:3;text-align:right;white-space:nowrap;align-self:start;font-size:.88rem}
   .dl b{display:block;font-size:.92rem}
   .dl small{color:var(--muted);display:block}
@@ -97,7 +100,8 @@
 
   <div class="controls">
     <input class="q" id="q" type="search" placeholder="Search name, organiser, city…" aria-label="Search">
-    <select id="topic" aria-label="Topic"><option value="">All topics</option></select>
+    <select id="animal" aria-label="Animals"><option value="">All animals</option></select>
+    <select id="theme" aria-label="Theme"><option value="">All themes</option></select>
     <select id="region" aria-label="Region"><option value="">All regions</option></select>
     <select id="year" aria-label="Year"><option value="">All years</option></select>
     <select id="format" aria-label="Format">
@@ -117,6 +121,7 @@
           <option value="unknown">Deadline not listed yet</option>
         </select>
       </label>
+      <label id="broadwrap" hidden><input type="checkbox" id="broad" checked> Include conferences covering all species</label>
       <label><input type="checkbox" id="past"> Show past conferences</label>
     </div>
     <label>Sort by
@@ -198,14 +203,18 @@
 
   const items = (data.conferences || []).map(c => ({
     ...c,
+    animals: c.animals || ["All species"],
+    themes: c.themes || c.topics || ["General welfare science"],
     isPast: c.end ? d(c.end) < today : (c.year && c.year < today.getUTCFullYear()),
     yr: c.start ? c.start.slice(0,4) : String(c.year || ""),
-    text: [c.name, c.series, c.organiser, c.city, c.country, c.notes, (c.topics||[]).join(" ")].join(" ").toLowerCase()
+    text: [c.name, c.series, c.organiser, c.city, c.country, c.notes, (c.animals||[]).join(" "), (c.themes||c.topics||[]).join(" ")].join(" ").toLowerCase()
   }));
 
   // Filters
   const uniq = arr => [...new Set(arr.filter(Boolean))].sort((a,b) => a.localeCompare(b));
-  uniq(items.flatMap(c => c.topics || [])).forEach(t => $("topic").insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`));
+  const ordered = (labels, used) => (labels || []).filter(l => used.has(l)).concat([...used].filter(l => !(labels || []).includes(l)).sort());
+  ordered(data.animal_labels, new Set(items.flatMap(c => c.animals))).forEach(t => $("animal").insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`));
+  ordered(data.theme_labels, new Set(items.flatMap(c => c.themes))).forEach(t => $("theme").insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`));
   [...new Set(items.map(c => c.yr).filter(Boolean))].sort().forEach(y => $("year").insertAdjacentHTML("beforeend", `<option>${y}</option>`));
   uniq(items.map(c => c.region)).forEach(r => $("region").insertAdjacentHTML("beforeend", `<option>${esc(r)}</option>`));
 
@@ -234,7 +243,7 @@
     const meta = [c.organiser && `<span>${esc(c.organiser)}</span>`, place && `<span>${esc(place)}</span>`].filter(Boolean).join("");
     const reg = c.registration_deadline && daysUntil(c.registration_deadline) >= 0 ? `Registration deadline ${fmtDate(c.registration_deadline)}. ` : "";
     const note = (reg || c.notes || (c.verify && review)) ? `<div class="note">${esc(reg)}${esc(c.notes || "")}${c.verify && review ? ' <span class="check">Details from a secondary source – please check.</span>' : ""}</div>` : "";
-    const tags = `<div class="tags"><span class="tag fmt">${esc(c.format || "in person")}</span>${(c.topics || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>`;
+    const tags = `<div class="tags"><span class="tag fmt">${esc(c.format || "in person")}</span>${c.animals.map(t => `<span class="tag animal">${esc(t)}</span>`).join("")}${c.themes.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>`;
     const src = c.origin === "auto" ? `<span class="src">Found on ${safeUrl(c.source_url) ? `<a href="${esc(c.source_url)}" target="_blank" rel="noopener">${esc(c.source)}</a>` : esc(c.source)}</span>` : "";
     const cal = c.start ? `<button type="button" data-ics="${esc(c.id)}">Add to calendar</button>` : "";
     const site = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">Website</a>` : "";
@@ -249,13 +258,18 @@
   let shown = PAGE_SIZE;
   function filtered(){
     const q = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-    const topic = $("topic").value, region = $("region").value, fmt = $("format").value;
+    const animal = $("animal").value, theme = $("theme").value, region = $("region").value, fmt = $("format").value;
+    const broad = $("broad").checked;
+    // Poultry counts as farm animals; "All species" conferences are included unless unticked
+    const animalOk = c => !animal || c.animals.includes(animal) ||
+      (animal === "Farm animals" && c.animals.includes("Poultry")) ||
+      (broad && animal !== "All species" && c.animals.includes("All species"));
     const abs = $("abstract").value, year = $("year").value;
     const past = $("past").checked || !!year;      // choosing a year shows all of that year, past included
     const isOpen = c => c.abstract_deadline && daysUntil(c.abstract_deadline) >= 0;
     let list = items.filter(c =>
       (past || !c.isPast) &&
-      (!topic || (c.topics || []).includes(topic)) &&
+      animalOk(c) && (!theme || c.themes.includes(theme)) &&
       (!region || c.region === region) &&
       (!fmt || c.format === fmt) &&
       (!year || c.yr === year) &&
@@ -274,6 +288,7 @@
   }
   function render(reset){
     if (reset) shown = PAGE_SIZE;
+    $("broadwrap").hidden = !$("animal").value || $("animal").value === "All species";
     const list = filtered();
     const upcoming = list.filter(c => !c.isPast).length;
     $("count").textContent = list.length
@@ -325,7 +340,7 @@
     if (b){ const c = items.find(x => x.id === b.dataset.ics); if (c) downloadIcs(c); }
   });
 
-  ["q","topic","region","year","format","abstract","past","sort"].forEach(id => $(id).addEventListener(id === "q" ? "input" : "change", () => render(true)));
+  ["q","animal","theme","region","year","format","abstract","broad","past","sort"].forEach(id => $(id).addEventListener(id === "q" ? "input" : "change", () => render(true)));
   $("more").addEventListener("click", () => { shown += PAGE_SIZE; render(false); });
   render(true);
 })();
