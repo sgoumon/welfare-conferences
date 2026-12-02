@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-02T21:05:09+00:00",
+ "updated": "2026-12-02T21:30:13+00:00",
  "today": "2026-12-02",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
+ "animal_labels": [
+  "Farm animals",
+  "Poultry",
+  "Aquatic animals",
+  "Laboratory animals",
+  "Companion animals",
+  "Horses",
+  "Zoo & wild animals",
+  "All species"
+ ],
+ "theme_labels": [
+  "General welfare science",
+  "Behaviour & cognition",
+  "Sentience & ethics",
+  "Policy, law & economics",
+  "Precision livestock & technology",
+  "3Rs"
+ ],
  "sources": [
   {
    "name": "Starting list",
@@ -69,6 +87,12 @@
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "00b61b0237"
   },
@@ -86,12 +110,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Zoo & wild animals"
+    "Zoo & wild animals",
+    "General welfare science"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Zoo & wild animals"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "127d8bafe7"
   },
@@ -109,12 +140,19 @@
    "abstract_deadline": "2026-04-28",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "General welfare science"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "2b89b1f343"
   },
@@ -139,6 +177,12 @@
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Companion animals"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "North America",
    "id": "a78720492e"
   },
@@ -157,12 +201,20 @@
    "registration_deadline": "",
    "topics": [
     "Aquatic animals",
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Aquatic animals",
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "Europe",
    "id": "dc2b064de5"
   },
@@ -180,14 +232,21 @@
    "abstract_deadline": "2026-05-23",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "General welfare science",
-    "Farm animals",
-    "Companion animals"
+    "Behaviour & cognition"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science",
+    "Behaviour & cognition"
+   ],
    "region": "Europe",
    "id": "1d0e1f95da"
   },
@@ -205,12 +264,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "General welfare science"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "64c9a0de54"
   },
@@ -228,13 +294,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Policy",
-    "law & economics"
+    "All species",
+    "Policy, law & economics"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Policy, law & economics"
+   ],
    "region": "North America",
    "id": "8fab95f2fb"
   },
@@ -259,6 +331,12 @@
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Companion animals"
+   ],
+   "themes": [
+    "Sentience & ethics"
+   ],
    "region": "Europe",
    "id": "5b48495b20"
   },
@@ -276,12 +354,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Poultry"
+    "Poultry",
+    "General welfare science"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Poultry"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "North America",
    "id": "7c8662cd72"
   },
@@ -299,12 +384,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Behaviour & cognition"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "North America",
    "id": "3752e9fec0"
   },
@@ -322,13 +414,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Behaviour & cognition",
-    "Zoo & wild animals"
+    "Zoo & wild animals",
+    "Behaviour & cognition"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Zoo & wild animals"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "Europe",
    "id": "a80af59600"
   },
@@ -346,14 +444,21 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "General welfare science",
-    "Behaviour & cognition",
-    "Farm animals"
+    "Behaviour & cognition"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science",
+    "Behaviour & cognition"
+   ],
    "region": "Asia",
    "id": "97b9517f19"
   },
@@ -371,12 +476,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Horses"
+    "Horses",
+    "General welfare science"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Horses"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "1273feafac"
   },
@@ -394,12 +506,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Behaviour & cognition"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "Europe",
    "id": "432f2c6701"
   },
@@ -424,6 +543,12 @@
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "Precision livestock & technology"
+   ],
    "region": "Europe",
    "id": "64e2b33dd4"
   },
@@ -441,13 +566,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Precision livestock & technology",
-    "Farm animals"
+    "Farm animals",
+    "Precision livestock & technology"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "Precision livestock & technology"
+   ],
    "region": "Europe",
    "id": "5ff9c0338c"
   },
@@ -465,12 +596,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "General welfare science"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "f56763a5b8"
   },
@@ -488,12 +626,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "North America",
    "id": "802c668db7"
   },
@@ -511,12 +656,19 @@
    "abstract_deadline": "2026-09-27",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Sentience & ethics"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Sentience & ethics"
+   ],
    "region": "Europe",
    "id": "140b2675c1"
   },
@@ -534,12 +686,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "Europe",
    "id": "fa822543bc"
   },
@@ -557,12 +716,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "North America",
    "id": "26b2aed593"
   },
@@ -580,12 +746,19 @@
    "abstract_deadline": "2026-08-15",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Behaviour & cognition"
    ],
    "notes": "ASAB days 8–9 Dec, PSGB day 10 Dec.",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "Europe",
    "id": "58734edb9a"
   },
@@ -603,13 +776,21 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs",
-    "Farm animals"
+    "Laboratory animals",
+    "Farm animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Laboratory animals",
+    "Farm animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "Europe",
    "id": "5e025afa6f"
   },
@@ -634,6 +815,12 @@
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "206ef05929"
   },
@@ -651,13 +838,21 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs",
+    "Laboratory animals",
+    "3Rs",
     "Behaviour & cognition"
    ],
    "notes": "Link goes to the Norecopa calendar listing.",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs",
+    "Behaviour & cognition"
+   ],
    "region": "Online",
    "id": "fd74ef60f3"
   },
@@ -675,12 +870,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Farm animals"
+    "Farm animals",
+    "General welfare science"
    ],
    "notes": "Abstract submission has closed.",
    "verify": true,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "adfde4a35b"
   },
@@ -698,12 +900,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "European congress on the 3Rs and new approach methodologies. Link goes to the Norecopa calendar listing.",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "Europe",
    "id": "5408965f37"
   },
@@ -721,12 +930,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Behaviour & cognition"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "Europe",
    "id": "703f07397d"
   },
@@ -744,13 +960,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "General welfare science",
-    "Sentience & ethics"
+    "All species",
+    "General welfare science"
    ],
    "notes": "Abstract submission has closed.",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Online",
    "id": "035e39fa06"
   },
@@ -768,12 +990,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Behaviour & cognition"
    ],
    "notes": "Traditionally a postgraduate and early-career conference. Abstract deadline to be confirmed.",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "Europe",
    "id": "92aed5d3cd"
   },
@@ -791,6 +1020,7 @@
    "abstract_deadline": "2026-11-06",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Behaviour & cognition",
     "Precision livestock & technology"
    ],
@@ -798,6 +1028,13 @@
    "verify": true,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Behaviour & cognition",
+    "Precision livestock & technology"
+   ],
    "region": "Europe",
    "id": "6e95eb52ca"
   },
@@ -815,6 +1052,7 @@
    "abstract_deadline": "2026-10-19",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Sentience & ethics",
     "General welfare science"
    ],
@@ -822,6 +1060,13 @@
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Sentience & ethics",
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "5784005085"
   },
@@ -839,12 +1084,19 @@
    "abstract_deadline": "2026-12-07",
    "registration_deadline": "",
    "topics": [
-    "Farm animals"
+    "Farm animals",
+    "General welfare science"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "7301c08bf7"
   },
@@ -862,14 +1114,21 @@
    "abstract_deadline": "2026-12-11",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Sentience & ethics",
-    "Policy",
-    "law & economics"
+    "Policy, law & economics"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Sentience & ethics",
+    "Policy, law & economics"
+   ],
    "region": "Europe",
    "id": "659548803f"
   },
@@ -887,13 +1146,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Precision livestock & technology",
-    "Farm animals"
+    "Farm animals",
+    "Precision livestock & technology"
    ],
    "notes": "Abstract submission opened 1 Sep 2026.",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "Precision livestock & technology"
+   ],
    "region": "North America",
    "id": "83fd8c961a"
   },
@@ -912,12 +1177,18 @@
    "registration_deadline": "2027-03-12",
    "topics": [
     "Poultry",
-    "Farm animals"
+    "General welfare science"
    ],
    "notes": "Registration deadline shown is early-bird.",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Poultry"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "9e7b490547"
   },
@@ -935,12 +1206,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "Europe",
    "id": "44f8e2329e"
   },
@@ -958,13 +1236,19 @@
    "abstract_deadline": "2027-01-29",
    "registration_deadline": "",
    "topics": [
-    "Precision livestock & technology",
-    "Farm animals"
+    "Farm animals",
+    "Precision livestock & technology"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "Precision livestock & technology"
+   ],
    "region": "Europe",
    "id": "83db95ae7e"
   },
@@ -982,13 +1266,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Policy",
-    "law & economics"
+    "All species",
+    "Policy, law & economics"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Policy, law & economics"
+   ],
    "region": "Europe",
    "id": "73b791c4d4"
   },
@@ -1006,12 +1296,19 @@
    "abstract_deadline": "2027-02-28",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "General welfare science"
    ],
    "notes": "Four 3-hour online sessions over two days.",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Online",
    "id": "eca6d6b612"
   },
@@ -1029,12 +1326,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Farm animals"
+    "Farm animals",
+    "General welfare science"
    ],
    "notes": "Registration opens late December 2026.",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "af1c769858"
   },
@@ -1059,6 +1363,12 @@
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "54f989c9f3"
   },
@@ -1076,12 +1386,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Behaviour & cognition"
    ],
    "notes": "",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "North America",
    "id": "7f20f1b61f"
   },
@@ -1099,12 +1416,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Horses"
+    "Horses",
+    "General welfare science"
    ],
    "notes": "Abstract and registration details expected in 2027.",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Horses"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "ab165eb0ae"
   },
@@ -1122,14 +1446,21 @@
    "abstract_deadline": "2027-02-15",
    "registration_deadline": "2027-05-07",
    "topics": [
+    "All species",
     "General welfare science",
-    "Behaviour & cognition",
-    "Farm animals"
+    "Behaviour & cognition"
    ],
    "notes": "Abstract submission opened 1 Dec 2026; registration opens 15 Feb 2027. Registration deadline shown is early-bird (also for presenters).",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science",
+    "Behaviour & cognition"
+   ],
    "region": "Europe",
    "id": "317d357d81"
   },
@@ -1147,12 +1478,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "Dates from a February 2025 press report; no official website found yet.",
    "verify": true,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "Asia",
    "id": "aa2cd1d68e"
   },
@@ -1177,6 +1515,12 @@
    "verify": true,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "Precision livestock & technology"
+   ],
    "region": "Europe",
    "id": "840d6ea39e"
   },
@@ -1194,12 +1538,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Behaviour & cognition"
    ],
    "notes": "XXXIX International Ethological Congress. Abstract submission opens December 2026 and closes March 2027 (exact date not given yet).",
    "verify": false,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "Europe",
    "id": "6644073330"
   },
@@ -1217,12 +1568,19 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Behaviour & cognition"
    ],
    "notes": "Announced by the ECBB 2026 organisers; dates and website not published yet.",
    "verify": true,
    "source": "Starting list",
    "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "Europe",
    "id": "45f92262a2"
   }

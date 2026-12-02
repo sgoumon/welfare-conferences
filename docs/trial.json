@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-02T21:05:09+00:00",
+ "updated": "2026-12-02T21:30:13+00:00",
  "today": "2026-12-02",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
+ "animal_labels": [
+  "Farm animals",
+  "Poultry",
+  "Aquatic animals",
+  "Laboratory animals",
+  "Companion animals",
+  "Horses",
+  "Zoo & wild animals",
+  "All species"
+ ],
+ "theme_labels": [
+  "General welfare science",
+  "Behaviour & cognition",
+  "Sentience & ethics",
+  "Policy, law & economics",
+  "Precision livestock & technology",
+  "3Rs"
+ ],
  "sources": [
   {
    "name": "Starting list",
@@ -62,13 +80,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "d3fc6f7fb2",
    "first_seen": "2026-12-01"
@@ -87,6 +112,7 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Behaviour & cognition"
    ],
    "notes": "",
@@ -94,6 +120,12 @@
    "source": "Purdue CAWS conference list",
    "source_url": "https://vet.purdue.edu/caws/conferences.php",
    "origin": "auto",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "Asia",
    "id": "f595e57c5a",
    "first_seen": "2026-12-01"
@@ -112,6 +144,7 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "General welfare science"
    ],
    "notes": "",
@@ -119,6 +152,12 @@
    "source": "Purdue CAWS conference list",
    "source_url": "https://vet.purdue.edu/caws/conferences.php",
    "origin": "auto",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "North America",
    "id": "1f177245d7",
    "first_seen": "2026-12-01"
@@ -137,6 +176,7 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "General welfare science"
    ],
    "notes": "",
@@ -144,6 +184,12 @@
    "source": "Purdue CAWS conference list",
    "source_url": "https://vet.purdue.edu/caws/conferences.php",
    "origin": "auto",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "",
    "id": "cc75bb22c7",
    "first_seen": "2026-12-01"
@@ -162,6 +208,7 @@
    "abstract_deadline": "2026-09-06",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "Behaviour & cognition"
    ],
    "notes": "",
@@ -169,6 +216,12 @@
    "source": "LIFT COST Action conference list",
    "source_url": "https://liftanimalwelfare.eu/news/animal-behaviour-and-welfare-conferences-2026-2027/",
    "origin": "auto",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "Behaviour & cognition"
+   ],
    "region": "Online",
    "id": "38c619dfed",
    "first_seen": "2026-12-01",
@@ -190,14 +243,22 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "Laboratory animals",
     "Precision livestock & technology",
-    "Laboratory animals & 3Rs"
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "Precision livestock & technology",
+    "3Rs"
+   ],
    "region": "",
    "id": "f623c80e84",
    "first_seen": "2026-12-01"
@@ -216,13 +277,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "507f966d26",
    "first_seen": "2026-12-01"
@@ -241,13 +309,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "eac66ce7c1",
    "first_seen": "2026-12-01"
@@ -266,13 +341,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "Europe",
    "id": "43d9742e36",
    "first_seen": "2026-12-01"
@@ -291,13 +373,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "77030eca55",
    "first_seen": "2026-12-01"
@@ -316,14 +405,22 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs",
-    "General welfare science"
+    "Laboratory animals",
+    "General welfare science",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "General welfare science",
+    "3Rs"
+   ],
    "region": "",
    "id": "10792e2ce1",
    "first_seen": "2026-12-01"
@@ -342,13 +439,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "c99adc059a",
    "first_seen": "2026-12-01"
@@ -367,13 +471,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "0ffdb4621a",
    "first_seen": "2026-12-01"
@@ -392,13 +503,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "2299ffe335",
    "first_seen": "2026-12-01"
@@ -417,13 +535,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "North America",
    "id": "8d582cb2ae",
    "first_seen": "2026-12-01"
@@ -442,13 +567,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "94ab401a92",
    "first_seen": "2026-12-01"
@@ -467,13 +599,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Farm animals"
+    "Farm animals",
+    "General welfare science"
    ],
    "notes": "",
    "verify": false,
    "source": "LIFT COST Action conference list",
    "source_url": "https://liftanimalwelfare.eu/news/animal-behaviour-and-welfare-conferences-2026-2027/",
    "origin": "auto",
+   "animals": [
+    "Farm animals"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "Europe",
    "id": "a035ce27d3",
    "first_seen": "2026-12-01"
@@ -492,6 +631,7 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
+    "All species",
     "General welfare science"
    ],
    "notes": "",
@@ -499,6 +639,12 @@
    "source": "Purdue CAWS conference list",
    "source_url": "https://vet.purdue.edu/caws/conferences.php",
    "origin": "auto",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
    "region": "",
    "id": "a6626db832",
    "first_seen": "2026-12-01"
@@ -517,13 +663,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "4df612a9e7",
    "first_seen": "2026-12-01"
@@ -542,13 +695,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "1b787ecc7c",
    "first_seen": "2026-12-01"
@@ -567,13 +727,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "7b89c4cbee",
    "first_seen": "2026-12-01"
@@ -592,13 +759,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "66957b622a",
    "first_seen": "2026-12-01"
@@ -617,13 +791,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "0aad1f075e",
    "first_seen": "2026-12-01"
@@ -642,13 +823,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "d38e0b2831",
    "first_seen": "2026-12-01"
@@ -667,13 +855,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "cd6c1abcad",
    "first_seen": "2026-12-01"
@@ -692,13 +887,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "395d37e373",
    "first_seen": "2026-12-01"
@@ -717,13 +919,20 @@
    "abstract_deadline": "",
    "registration_deadline": "",
    "topics": [
-    "Laboratory animals & 3Rs"
+    "Laboratory animals",
+    "3Rs"
    ],
    "notes": "",
    "verify": false,
    "source": "Norecopa meetings calendar",
    "source_url": "https://norecopa.no/meetings/meetings-calendar",
    "origin": "auto",
+   "animals": [
+    "Laboratory animals"
+   ],
+   "themes": [
+    "3Rs"
+   ],
    "region": "",
    "id": "18741cbfb0",
    "first_seen": "2026-12-01"
