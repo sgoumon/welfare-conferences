@@ -15,6 +15,7 @@
 
 settings:
   update_frequency: "weekly, on Mondays"
+  site_url: "https://sgoumon.github.io/welfare-conferences/"   # used in the weekly reminder
   archive_years: 3                 # past conferences stay under "Show past conferences" this long
   request_delay_seconds: 1.5
   user_agent: "AWS-Toolbox-Conferences/1.0 (+https://www.sebastiengoumon.com)"
