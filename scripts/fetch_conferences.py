@@ -728,6 +728,10 @@ def attention_items(curated: list, fetcher: Fetcher | None, check_links: bool) -
     for r in curated:
         if r.get("end") and r["end"] < TODAY.isoformat():
             continue
+        if r.get("verify"):
+            items.append({"type": "check details", "name": r["name"],
+                          "detail": "Details come from a secondary source. Check them on the official site, then "
+                                    "delete `verify: true` in conferences.yaml.", "url": r.get("url", "")})
         if not r.get("start"):
             items.append({"type": "dates missing", "name": r["name"],
                           "detail": "Dates not announced yet in conferences.yaml.", "url": r.get("url", "")})
@@ -749,7 +753,7 @@ def attention_items(curated: list, fetcher: Fetcher | None, check_links: bool) -
                 note = " (site may block automated checks; open it to confirm)" if status in (401, 403, 429) else ""
                 items.append({"type": "link problem", "name": r["name"],
                               "detail": f"Link returned {status}{note}.", "url": url})
-    order = {"link problem": 0, "deadline soon": 1, "dates missing": 2, "next edition": 3}
+    order = {"link problem": 0, "deadline soon": 1, "dates missing": 2, "check details": 3, "next edition": 4}
     return sorted(items, key=lambda a: order.get(a["type"], 9))
 
 
