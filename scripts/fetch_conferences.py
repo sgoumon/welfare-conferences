@@ -540,12 +540,25 @@ PARSERS = {"labelled": parse_labelled, "blocks": parse_blocks, "list_items": par
 
 # --------------------------------------------------------------------------- building records
 
-def assign_topics(name: str, topic_rx: dict, defaults) -> list:
-    found = [t for t, rx in topic_rx.items() if rx and rx.search(name)]
+ANIMAL_LABELS: list = []      # filled from sources.yaml (animals:)
+THEME_LABELS: list = []       # filled from sources.yaml (themes:)
+ALL_SPECIES = "All species"
+GENERAL = "General welfare science"
+
+
+def split_tags(labels) -> tuple:
+    """Sort a mixed tag list into (animals, themes), adding the defaults when a group is empty."""
+    animals = [t for t in labels if t in ANIMAL_LABELS]
+    themes = [t for t in labels if t not in ANIMAL_LABELS and t != ALL_SPECIES]
+    return animals or [ALL_SPECIES], themes or [GENERAL]
+
+
+def assign_tags(name: str, tag_rx: dict, defaults) -> tuple:
+    found = [t for t, rx in tag_rx.items() if rx and rx.search(name)]
     for t in defaults or []:
         if t not in found:
             found.append(t)
-    return found or ["General welfare science"]
+    return split_tags(found)
 
 
 def split_place(place: str):
@@ -593,19 +606,21 @@ def curated_records(conf: dict) -> list:
             "url": c.get("url", ""),
             "abstract_deadline": iso(c.get("abstract_deadline")),
             "registration_deadline": iso(c.get("registration_deadline")),
-            "topics": list(c.get("topics") or ["General welfare science"]),
+            "topics": list(c.get("topics") or []),
             "notes": c.get("notes", ""),
             "verify": bool(c.get("verify")),
             "source": "Starting list",
             "origin": "curated",
         }
+        rec["animals"], rec["themes"] = split_tags(rec["topics"])
+        rec["topics"] = rec["animals"] + rec["themes"]
         rec["region"] = region_for(rec["country"], fmt)
         rec["id"] = make_id(rec["name"], rec["start"] or rec["year"])
         out.append(rec)
     return out
 
 
-def auto_record(raw: dict, source: dict, topic_rx: dict) -> dict:
+def auto_record(raw: dict, source: dict, tag_rx: dict) -> dict:
     city, country = split_place(raw.get("place", ""))
     country = raw.get("country") or country
     fmt = raw.get("format") or "in person"
@@ -624,13 +639,15 @@ def auto_record(raw: dict, source: dict, topic_rx: dict) -> dict:
         "url": raw.get("url", ""),
         "abstract_deadline": raw["abstract_deadline"].isoformat() if raw.get("abstract_deadline") else "",
         "registration_deadline": "",
-        "topics": assign_topics(raw["name"], topic_rx, source.get("default_topics")),
+        "topics": [],
         "notes": "",
         "verify": False,
         "source": source["name"],
         "source_url": source.get("home") or source.get("url", ""),
         "origin": "auto",
     }
+    rec["animals"], rec["themes"] = assign_tags(raw["name"], tag_rx, source.get("default_topics"))
+    rec["topics"] = rec["animals"] + rec["themes"]
     rec["region"] = region_for(country, fmt)
     rec["id"] = make_id(rec["name"], rec["start"])
     if raw.get("approved"):
@@ -981,7 +998,11 @@ def main() -> int:
     cfg = yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8")) or {}
     settings = cfg.get("settings", {}) or {}
     archive_years = int(settings.get("archive_years", 3))
-    topic_rx = {t: keyword_regex(words) for t, words in (cfg.get("topics") or {}).items()}
+    animals_cfg = cfg.get("animals") or {}
+    themes_cfg = cfg.get("themes") or cfg.get("topics") or {}
+    ANIMAL_LABELS[:] = list(animals_cfg)
+    THEME_LABELS[:] = list(themes_cfg)
+    tag_rx = {t: keyword_regex(words) for t, words in {**animals_cfg, **themes_cfg}.items()}
     keyword_rx = keyword_regex(cfg.get("keywords") or [])
     exclude_rx = keyword_regex(cfg.get("exclude_keywords") or [])
     hide = {str(h).strip().lower() for h in (cfg.get("hide") or [])}
@@ -1010,7 +1031,7 @@ def main() -> int:
                     continue
                 if source.get("filter") == "topic" and keyword_rx and not keyword_rx.search(raw["name"]):
                     continue
-                rec = auto_record(raw, source, topic_rx)
+                rec = auto_record(raw, source, tag_rx)
                 if rec["id"] in hide or rec["name"].lower() in hide:
                     continue
                 found.append(rec)
@@ -1022,6 +1043,10 @@ def main() -> int:
             print(f"[{name}] {status}", file=sys.stderr)
         # keep events seen before (archive), current run overrides
         kept = dict(previous_by_source.get(name, {}))
+        for old in kept.values():
+            if "animals" not in old:
+                old["animals"], old["themes"] = assign_tags(old["name"], tag_rx, source.get("default_topics"))
+                old["topics"] = old["animals"] + old["themes"]
         for rec in found:
             old = kept.get(rec["id"])
             if old and old.get("first_seen"):
@@ -1053,6 +1078,8 @@ def main() -> int:
         "today": TODAY.isoformat(),
         "update_frequency": settings.get("update_frequency", "weekly"),
         "submit_url": settings.get("submit_url", ""),
+        "animal_labels": ANIMAL_LABELS + [ALL_SPECIES],
+        "theme_labels": THEME_LABELS,
         "sources": [{"name": "Starting list", "home": "", "status": "ok", "count": len(curated), "trial": False}]
                    + statuses,
     }
