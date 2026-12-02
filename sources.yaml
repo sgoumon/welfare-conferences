@@ -24,20 +24,25 @@ settings:
   look_for_deadlines: true         # read conference websites for abstract deadlines missing from the list
   submit_url: ""                   # link to your Google Form; shows a "Suggest a conference" button
 
-# Topic labels used for filters. Automatic events get topics from these keywords (title only).
-topics:
-  Farm animals: [farm, livestock, dairy, cattle, cow*, pig*, swine, sheep, goat*, buiatri*, ruminant*, EAAP]
+# Tags used for the two filters on the page. Conferences in the starting list get the tags written in
+# their `topics:` line; automatic ones get them from these keywords in their title.
+# A conference with no animal tag is shown as "All species"; with no theme tag, as "General welfare science".
+animals:           # shown in this order in the "Animals" filter
+  Farm animals: [farm, livestock, dairy, cattle, cow*, pig*, swine, porcine, sheep, goat*, buiatri*, ruminant*, EAAP]
   Poultry: [poultry, broiler*, hen*, chicken*, laying, WPSA, avian]
   Aquatic animals: [fish, aquatic, aquaculture, crustacean*, cephalopod*, shrimp]
-  Laboratory animals & 3Rs: [laboratory, lab animal*, 3Rs, alternatives, FELASA, AALAS, LASA, EUSAAT, severe suffering, research animal*, refinement]
-  Companion animals: [companion, dog*, cat, cats, canine, feline, pet*, shelter*, anthrozoolog*, ISAZ]
+  Laboratory animals: [laboratory, lab animal*, FELASA, AALAS, LASA, research animal*]
+  Companion animals: [companion, dog*, cat, cats, canine, feline, pet*, shelter*]
   Horses: [horse*, equine, equitation, ISES]
-  Zoo & wild animals: [zoo*, wild*, wildlife, enrichment, BIAZA, EAZA, aquari*]
-  Behaviour & cognition: [behaviour, behavior, behavioural, behavioral, ethology, etholog*, cognition, ASAB, ISAE]
-  Sentience & ethics: [sentience, ethic*, moral, philosophy, one welfare, one health]
+  Zoo & wild animals: [zoo*, wild*, wildlife, BIAZA, EAZA, aquari*]
+
+themes:            # shown in this order in the "Theme" filter
+  General welfare science: [animal welfare, welfare science, UFAW, AWRN]
+  Behaviour & cognition: [behaviour, behavior, behavioural, behavioral, ethology, etholog*, cognition, ASAB, ISAE, enrichment]
+  Sentience & ethics: [sentience, ethic*, moral, philosophy, one welfare, anthrozoolog*, ISAZ]
   Policy, law & economics: [law, legal, policy, economics, governance, legislation]
   Precision livestock & technology: [precision, PLF, sensor*, technology, AI, artificial intelligence, digital]
-  General welfare science: [animal welfare, welfare science, UFAW, AWRN]
+  3Rs: [3Rs, alternatives, EUSAAT, severe suffering, refinement, NAMs]
 
 keywords:          # used only by sources with `filter: topic`
   - welfare
@@ -90,7 +95,7 @@ sources:
     url: https://norecopa.no/meetings/meetings-calendar
     home: https://norecopa.no/meetings/meetings-calendar
     include_words: [congress, conference, symposium, meeting, summit, forum]
-    default_topics: [Laboratory animals & 3Rs]
+    default_topics: [Laboratory animals, 3Rs]
     trial: true
 
   - name: Ethological Society meetings list

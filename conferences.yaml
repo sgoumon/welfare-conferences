@@ -11,7 +11,8 @@
 #   url                   – official page
 #   abstract_deadline     – YYYY-MM-DD (leave out if unknown)
 #   registration_deadline – YYYY-MM-DD, early-bird or final, say which in notes
-#   topics                – choose from the list in sources.yaml (topics:)
+#   topics                – animal and theme tags from sources.yaml (animals:, themes:), mixed in one list;
+#                           leave out animal tags for conferences covering all species
 #   notes                 – short free text shown on the page
 #   verify: true          – listed under "check details" on the review page (facts from a third-party listing)
 #   deadline_check: false – stop the weekly run suggesting an abstract deadline for this conference
@@ -46,7 +47,7 @@ conferences:
     country: United States
     format: in person
     url: https://www.scaw.com/annual-winter-conference
-    topics: [Laboratory animals & 3Rs]
+    topics: [Laboratory animals, 3Rs]
 
   - name: LARN 2026 – Large Animal Research Network Conference
     series: LARN
@@ -57,7 +58,7 @@ conferences:
     country: United Kingdom
     format: in person
     url: https://vet.ed.ac.uk/roslin/engineering-biology/training-events/events
-    topics: [Laboratory animals & 3Rs, Farm animals]
+    topics: [Laboratory animals, 3Rs, Farm animals]
 
   - name: 1st Scientific Conference on Animal Health & Welfare (EUP AH&W)
     series: EUP AH&W Scientific Conference
@@ -78,7 +79,7 @@ conferences:
     end: 2027-02-10
     format: online
     url: https://norecopa.no/meetings/meetings-calendar
-    topics: [Laboratory animals & 3Rs, Behaviour & cognition]
+    topics: [Laboratory animals, 3Rs, Behaviour & cognition]
     notes: Link goes to the Norecopa calendar listing.
 
   - name: EUSAAT Congress 2027
@@ -90,7 +91,7 @@ conferences:
     country: Austria
     format: in person
     url: https://norecopa.no/meetings/meetings-calendar
-    topics: [Laboratory animals & 3Rs]
+    topics: [Laboratory animals, 3Rs]
     notes: European congress on the 3Rs and new approach methodologies. Link goes to the Norecopa calendar listing.
 
   - name: ETHO 2027 – Annual Meeting of the Ethological Society
@@ -111,7 +112,7 @@ conferences:
     end: 2027-03-24
     format: online
     url: https://sciforum.net/event/iocan2027
-    topics: [General welfare science, Sentience & ethics]
+    topics: [General welfare science]
     notes: Abstract submission has closed.
 
   - name: CenSAS 10th Anniversary Conference
@@ -137,7 +138,7 @@ conferences:
     format: in person
     url: https://www.lse.ac.uk/sentience/news/sentience-science-ethics-law-call-for-abstracts
     abstract_deadline: 2026-12-11
-    topics: [Sentience & ethics, Policy, law & economics]
+    topics: [Sentience & ethics, "Policy, law & economics"]
 
   - name: 4th U.S. Precision Livestock Farming Conference
     series: US PLF Conference
@@ -162,7 +163,7 @@ conferences:
     url: https://espw2027.com/
     abstract_deadline: 2026-11-02
     registration_deadline: 2027-03-12
-    topics: [Poultry, Farm animals]
+    topics: [Poultry]
     notes: Registration deadline shown is early-bird.
 
   - name: "17th FELASA Congress – Innovation, Ethics, and the 3Rs in a Changing World"
@@ -174,7 +175,7 @@ conferences:
     country: Germany
     format: in person
     url: https://felasa.eu/announcements/id/72/t/felasa-2027-congress-call-for-session-proposals-until-30jun26/
-    topics: [Laboratory animals & 3Rs]
+    topics: [Laboratory animals, 3Rs]
 
   - name: Animal Welfare Economics Conference 2027
     series: Animal Welfare Economics Conference
@@ -185,7 +186,7 @@ conferences:
     country: France
     format: in person
     url: https://www.tse-fr.eu/animal-welfare-economics-conference-2027
-    topics: [Policy, law & economics]
+    topics: ["Policy, law & economics"]
 
   - name: Science for Animal Welfare 2027
     series: Science for Animal Welfare conference
@@ -232,7 +233,7 @@ conferences:
     url: https://www.vetmeduni.ac.at/isae2027
     abstract_deadline: 2027-02-15
     registration_deadline: 2027-05-07
-    topics: [General welfare science, Behaviour & cognition, Farm animals]
+    topics: [General welfare science, Behaviour & cognition]
     notes: Abstract submission opened 1 Dec 2026; registration opens 15 Feb 2027. Registration deadline shown is early-bird (also for presenters).
 
   - name: WC14 – 14th World Congress on Alternatives and Animal Use in the Life Sciences
@@ -243,7 +244,7 @@ conferences:
     city: Seoul (COEX)
     country: South Korea
     format: in person
-    topics: [Laboratory animals & 3Rs]
+    topics: [Laboratory animals, 3Rs]
     verify: true
     notes: Dates from a February 2025 press report; no official website found yet.
 
@@ -421,7 +422,7 @@ conferences:
     country: Switzerland
     format: in person
     url: https://www.fiwi.vetsuisse.unibe.ch/continued_education/swiss_fish_welfare_meeting_2026/index_eng.html
-    topics: [Aquatic animals, Laboratory animals & 3Rs]
+    topics: [Aquatic animals, Laboratory animals, 3Rs]
 
   - name: ISAE South-West Europe Regional Meeting 2026
     series: ISAE South-West Europe Regional Meeting
@@ -433,7 +434,7 @@ conferences:
     format: in person
     url: https://benessereanimale.unimi.it/
     abstract_deadline: 2026-05-23
-    topics: [General welfare science, Farm animals, Companion animals]
+    topics: [General welfare science, Behaviour & cognition]
 
   - name: UFAW Centenary Conference 2026
     series: UFAW Conference
@@ -455,7 +456,7 @@ conferences:
     country: United States
     format: in person
     url: https://www.aw-econ.org/community/conferences
-    topics: [Policy, law & economics]
+    topics: ["Policy, law & economics"]
 
   - name: 35th International Society for Anthrozoology Conference
     series: ISAZ Conference
@@ -510,7 +511,7 @@ conferences:
     country: India
     format: in person
     url: https://isae2026delhi.in/
-    topics: [General welfare science, Behaviour & cognition, Farm animals]
+    topics: [General welfare science, Behaviour & cognition]
 
   - name: "21st ISES Conference – The Nature of Horses"
     series: ISES Conference
@@ -577,7 +578,7 @@ conferences:
     country: United States
     format: in person
     url: https://www.aalas.org/meeting/main
-    topics: [Laboratory animals & 3Rs]
+    topics: [Laboratory animals, 3Rs]
 
   - name: 5th Swiss Animal-Environmental Ethics Network Meeting
     series: Swiss Animal-Environmental Ethics Network Meeting
@@ -600,4 +601,4 @@ conferences:
     country: United Kingdom
     format: in person
     url: https://nc3rs.org.uk/events/6th-rspca-uk-focus-severe-suffering-meeting
-    topics: [Laboratory animals & 3Rs]
+    topics: [Laboratory animals, 3Rs]
