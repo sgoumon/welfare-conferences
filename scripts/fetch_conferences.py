@@ -273,6 +273,10 @@ class Fetcher:
         self.last = 0.0
 
     def get(self, url, timeout=30):
+        if not hasattr(self, "cache"):
+            self.cache = {}
+        if url in self.cache:
+            return self.cache[url]
         wait = self.delay - (time.time() - self.last)
         if wait > 0:
             time.sleep(wait)
@@ -281,6 +285,7 @@ class Fetcher:
         r.raise_for_status()
         if not r.encoding or r.encoding.lower() == "iso-8859-1":
             r.encoding = r.apparent_encoding
+        self.cache[url] = r.text
         return r.text
 
     def check(self, url):
@@ -757,6 +762,180 @@ def attention_items(curated: list, fetcher: Fetcher | None, check_links: bool) -
     return sorted(items, key=lambda a: order.get(a["type"], 9))
 
 
+# --------------------------------------------------------------------------- deadline hints
+
+HINT_TOPIC = re.compile(r"\b(abstracts?|submissions?|call for (?:papers|abstracts|contributions|posters)|posters?)\b", re.I)
+HINT_CLOSE = re.compile(r"\b(deadline|due|close[sd]?|closing|until|by|latest|ends?)\b", re.I)
+HINT_OPEN_ONLY = re.compile(r"\bopen(s|ing)?\b", re.I)
+HINT_LINK = re.compile(r"abstract|call|submission|deadline|important.?dates|key.?dates|dates", re.I)
+
+
+def all_dates(text: str):
+    out, rest = [], text
+    while True:
+        found = find_dates(rest)
+        if not found:
+            return out
+        start, end, span, norm = found
+        out.append((start, end))
+        rest = norm[span[1]:]
+
+
+def deadline_hints_in(lines: list, conf_start) -> list:
+    """Lines that name an abstract deadline in the future (before the conference)."""
+    hints = []
+    texts = [l["text"] for l in lines]
+    for i, text in enumerate(texts):
+        # a label line ("Abstract submission:") followed by a value line ("Deadline: 15 Feb 2027")
+        if HINT_TOPIC.search(text):
+            context = text
+        elif (i and HINT_TOPIC.search(texts[i - 1]) and len(texts[i - 1]) < 80 and not all_dates(texts[i - 1])
+              and not re.search(r"registration|early.?bird|fee", text, re.I)):
+            context = texts[i - 1] + " " + text           # label cell, then value cell
+        else:
+            context = ""
+        if not context or len(context) > 400:
+            continue
+        if not HINT_CLOSE.search(context) and HINT_OPEN_ONLY.search(context):
+            continue
+        if not HINT_CLOSE.search(context):
+            continue
+        for start, _ in all_dates(text):
+            if TODAY <= start and (not conf_start or start < conf_start):
+                hints.append((start, text[:160]))
+                break
+    return hints
+
+
+def find_deadline_hint(fetcher: Fetcher, url: str, conf_start):
+    """Look on the conference page, and on up to 3 linked pages about abstracts/dates, for a deadline."""
+    html = fetcher.get(url)
+    lines = page_lines(html, url)
+    hints = deadline_hints_in(lines, conf_start)
+    if not hints:
+        host = urlparse(url).netloc
+        soup = BeautifulSoup(html, "html.parser")
+        seen, follow = {url}, []
+        for a in soup.find_all("a", href=True):
+            href = urljoin(url, a["href"].split("#")[0])
+            label = a.get_text(" ", strip=True) + " " + href
+            if urlparse(href).netloc == host and href not in seen and HINT_LINK.search(label):
+                seen.add(href)
+                follow.append(href)
+        for link in follow[:3]:
+            try:
+                hints = deadline_hints_in(page_lines(fetcher.get(link), link), conf_start)
+            except Exception:
+                continue
+            if hints:
+                return hints[0][0], hints[0][1], link
+        return None
+    return hints[0][0], hints[0][1], url
+
+
+def deadline_hint_items(conf: dict, curated: list, fetcher: Fetcher) -> list:
+    raw = {str(c["name"]).strip(): c for c in conf.get("conferences", []) or []}
+    items = []
+    for r in curated:
+        if r.get("abstract_deadline") or not r.get("url") or not r.get("start") or r["start"] < TODAY.isoformat():
+            continue
+        if raw.get(r["name"], {}).get("deadline_check") is False:
+            continue
+        try:
+            hit = find_deadline_hint(fetcher, r["url"], dt.date.fromisoformat(r["start"]))
+        except Exception as exc:
+            print(f"[deadline check] {r['name'][:50]}: {type(exc).__name__}", file=sys.stderr)
+            continue
+        if hit:
+            date, text, where = hit
+            items.append({"type": "possible deadline", "name": r["name"],
+                          "detail": f"The website seems to give an abstract deadline of {date:%d %b %Y} "
+                                    f"(\u201c{text}\u201d). If right, add `abstract_deadline: {date.isoformat()}` "
+                                    f"in conferences.yaml; if wrong, add `deadline_check: false` there.",
+                          "url": where})
+    print(f"[deadline check] {len(items)} possible deadline(s) found")
+    return items
+
+
+# --------------------------------------------------------------------------- change detector
+
+MONTH_NAMES = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+
+
+def page_text(html: str) -> str:
+    soup = BeautifulSoup(html, "html.parser")
+    for tag in soup(["script", "style", "noscript"]):
+        tag.decompose()
+    return normalise_text(soup.get_text(" ", strip=True)).replace("\u2028", " ")
+
+
+def date_on_page(date: dt.date, text: str) -> bool:
+    """True if the day and month of `date` appear together, e.g. '7 June', 'June 7', '7-10 June', '07.06.2027'."""
+    day, mon = date.day, MONTH_NAMES[date.month - 1]
+    patterns = [
+        rf"(?<!\d){day}\.?(?:\s*(?:-|to|until|and|&)\s*\d{{1,2}}\.?)?\s+(?:of\s+)?{mon}",   # 7 June / 7-10 June
+        rf"\b{mon}[a-z]*\.?\s+{day}(?!\d)",                                                  # June 7
+        rf"(?<!\d)0?{day}[./]0?{date.month}[./](?:{date.year}|{date.year % 100})(?!\d)",       # 07.06.2027
+        rf"\b{date.year}-{date.month:02d}-{date.day:02d}\b",                                   # 2027-06-07
+    ]
+    return any(re.search(p, text, re.I) for p in patterns)
+
+
+def site_texts(fetcher: Fetcher, url: str) -> list:
+    """Text of the conference page plus up to 3 linked pages about dates, abstracts or registration."""
+    html = fetcher.get(url)
+    texts = [page_text(html)]
+    host = urlparse(url).netloc
+    soup = BeautifulSoup(html, "html.parser")
+    seen, follow = {url}, []
+    for a in soup.find_all("a", href=True):
+        href = urljoin(url, a["href"].split("#")[0])
+        label = a.get_text(" ", strip=True) + " " + href
+        if urlparse(href).netloc == host and href not in seen and \
+                re.search(r"abstract|call|submission|deadline|dates|registration|programme|program", label, re.I):
+            seen.add(href)
+            follow.append(href)
+    for link in follow[:3]:
+        try:
+            texts.append(page_text(fetcher.get(link)))
+        except Exception:
+            continue
+    return texts
+
+
+def change_items(conf: dict, curated: list, fetcher: Fetcher) -> list:
+    """Flag listed dates and deadlines that can no longer be found on the conference's own website."""
+    raw = {str(c["name"]).strip(): c for c in conf.get("conferences", []) or []}
+    items, checked = [], 0
+    for r in curated:
+        if not r.get("url") or not r.get("start") or r["end"] < TODAY.isoformat():
+            continue
+        if raw.get(r["name"], {}).get("change_check") is False:
+            continue
+        try:
+            text = " ".join(site_texts(fetcher, r["url"]))
+        except Exception:
+            continue                                   # unreachable sites are reported by the link check
+        checked += 1
+        missing = []
+        start, end = dt.date.fromisoformat(r["start"]), dt.date.fromisoformat(r["end"])
+        if not date_on_page(start, text):              # the start day is enough: ranges are written in many ways
+            missing.append(f"start date {start:%d %b %Y}")
+        for key, label in (("abstract_deadline", "abstract deadline"), ("registration_deadline", "registration deadline")):
+            if r.get(key) and r[key] >= TODAY.isoformat():
+                d = dt.date.fromisoformat(r[key])
+                if not date_on_page(d, text):
+                    missing.append(f"{label} {d:%d %b %Y}")
+        if missing:
+            items.append({"type": "possible change", "name": r["name"],
+                          "detail": "Could not find the " + " and the ".join(missing) + " on the website. They may "
+                                    "have changed, or the site writes them differently. Check, then update "
+                                    "conferences.yaml (or add `change_check: false` to stop this warning).",
+                          "url": r["url"]})
+    print(f"[change check] {checked} websites read, {len(items)} possible change(s)")
+    return items
+
+
 # --------------------------------------------------------------------------- weekly reminder
 
 def write_notice(trial_list: list, attention: list, statuses: list, settings: dict) -> None:
@@ -765,7 +944,7 @@ def write_notice(trial_list: list, attention: list, statuses: list, settings: di
     if path.exists():
         path.unlink()
     new_events = [r for r in trial_list if r.get("first_seen") == TODAY.isoformat()]
-    urgent = [a for a in attention if a["type"] in ("link problem", "deadline soon")]
+    urgent = [a for a in attention if a["type"] in ("possible change", "possible deadline", "link problem", "deadline soon")]
     broken = [s for s in statuses if s["status"] != "ok"]
     if not (new_events or urgent or broken):
         return
@@ -881,6 +1060,10 @@ def main() -> int:
     (DOCS / "conferences.json").write_text(
         json.dumps({**meta, "conferences": public_list}, ensure_ascii=False, indent=1), encoding="utf-8")
     attention = attention_items(curated, fetcher, bool(settings.get("check_links", True)))
+    if settings.get("look_for_deadlines", True):
+        attention = deadline_hint_items(conf, curated, fetcher) + attention
+    if settings.get("check_for_changes", True):
+        attention = change_items(conf, curated, fetcher) + attention
     (DOCS / "trial.json").write_text(
         json.dumps({**meta, "conferences": trial_list, "attention": attention}, ensure_ascii=False, indent=1),
         encoding="utf-8")
