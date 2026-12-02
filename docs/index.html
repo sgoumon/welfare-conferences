@@ -227,7 +227,9 @@
     return `<b>${esc(day)}</b><small>${MON[s.getUTCMonth()]} ${s.getUTCFullYear()}</small>`;
   }
   function deadline(c){
-    if (!c.abstract_deadline) return "";
+    if (!c.abstract_deadline){
+      return c.abstracts_closed ? `<div class="dl closed"><b>Abstracts closed</b></div>` : "";
+    }
     const n = daysUntil(c.abstract_deadline);
     if (n < 0) return `<div class="dl closed"><b>Abstracts closed</b><small>${esc(fmtDate(c.abstract_deadline))}</small></div>`;
     const left = n === 0 ? "today" : n === 1 ? "1 day left" : `${n} days left`;
@@ -268,7 +270,7 @@
       (!region || c.region === region) &&
       (!fmt || c.format === fmt) &&
       (!year || c.yr === year) &&
-      (!abs || (abs === "open" && isOpen(c)) || (abs === "closed" && c.abstract_deadline && !isOpen(c))) &&
+      (!abs || (abs === "open" && isOpen(c)) || (abs === "closed" && ((c.abstract_deadline && !isOpen(c)) || c.abstracts_closed))) &&
       q.every(w => c.text.includes(w)));
     const byDate = (a,b) => (a.start || `${a.year||9999}-12-31`).localeCompare(b.start || `${b.year||9999}-12-31`) || a.name.localeCompare(b.name);
     if ($("sort").value === "deadline"){
