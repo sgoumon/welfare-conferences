@@ -100,7 +100,7 @@
 
   <div class="controls">
     <input class="q" id="q" type="search" placeholder="Search name, organiser, city…" aria-label="Search">
-    <select id="animal" aria-label="Animals"><option value="">All animals</option></select>
+    <select id="animal" aria-label="Animal category"><option value="">All categories</option></select>
     <select id="theme" aria-label="Theme"><option value="">All themes</option></select>
     <select id="region" aria-label="Region"><option value="">All regions</option></select>
     <select id="year" aria-label="Year"><option value="">All years</option></select>
@@ -121,7 +121,7 @@
           <option value="unknown">Deadline not listed yet</option>
         </select>
       </label>
-      <label id="broadwrap" hidden><input type="checkbox" id="broad" checked> Include conferences covering all species</label>
+      <label id="broadwrap" hidden><input type="checkbox" id="broad" checked> Include conferences covering all categories</label>
       <label><input type="checkbox" id="past"> Show past conferences</label>
     </div>
     <label>Sort by
@@ -213,7 +213,7 @@
   // Filters
   const uniq = arr => [...new Set(arr.filter(Boolean))].sort((a,b) => a.localeCompare(b));
   const ordered = (labels, used) => (labels || []).filter(l => used.has(l)).concat([...used].filter(l => !(labels || []).includes(l)).sort());
-  ordered(data.animal_labels, new Set(items.flatMap(c => c.animals))).forEach(t => $("animal").insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`));
+  ordered(data.animal_labels, new Set(items.flatMap(c => c.animals).filter(t => t !== "All species"))).forEach(t => $("animal").insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`));
   ordered(data.theme_labels, new Set(items.flatMap(c => c.themes))).forEach(t => $("theme").insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`));
   [...new Set(items.map(c => c.yr).filter(Boolean))].sort().forEach(y => $("year").insertAdjacentHTML("beforeend", `<option>${y}</option>`));
   uniq(items.map(c => c.region)).forEach(r => $("region").insertAdjacentHTML("beforeend", `<option>${esc(r)}</option>`));
@@ -243,7 +243,7 @@
     const meta = [c.organiser && `<span>${esc(c.organiser)}</span>`, place && `<span>${esc(place)}</span>`].filter(Boolean).join("");
     const reg = c.registration_deadline && daysUntil(c.registration_deadline) >= 0 ? `Registration deadline ${fmtDate(c.registration_deadline)}. ` : "";
     const note = (reg || c.notes || (c.verify && review)) ? `<div class="note">${esc(reg)}${esc(c.notes || "")}${c.verify && review ? ' <span class="check">Details from a secondary source – please check.</span>' : ""}</div>` : "";
-    const tags = `<div class="tags"><span class="tag fmt">${esc(c.format || "in person")}</span>${c.animals.map(t => `<span class="tag animal">${esc(t)}</span>`).join("")}${c.themes.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>`;
+    const tags = `<div class="tags"><span class="tag fmt">${esc(c.format || "in person")}</span>${c.animals.filter(t => t !== "All species").map(t => `<span class="tag animal">${esc(t)}</span>`).join("")}${c.themes.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>`;
     const src = c.origin === "auto" ? `<span class="src">Found on ${safeUrl(c.source_url) ? `<a href="${esc(c.source_url)}" target="_blank" rel="noopener">${esc(c.source)}</a>` : esc(c.source)}</span>` : "";
     const cal = c.start ? `<button type="button" data-ics="${esc(c.id)}">Add to calendar</button>` : "";
     const site = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">Website</a>` : "";
@@ -260,10 +260,8 @@
     const q = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const animal = $("animal").value, theme = $("theme").value, region = $("region").value, fmt = $("format").value;
     const broad = $("broad").checked;
-    // Poultry counts as farm animals; "All species" conferences are included unless unticked
-    const animalOk = c => !animal || c.animals.includes(animal) ||
-      (animal === "Farm animals" && c.animals.includes("Poultry")) ||
-      (broad && animal !== "All species" && c.animals.includes("All species"));
+    // conferences covering all categories are included unless the box is unticked
+    const animalOk = c => !animal || c.animals.includes(animal) || (broad && c.animals.includes("All species"));
     const abs = $("abstract").value, year = $("year").value;
     const past = $("past").checked || !!year;      // choosing a year shows all of that year, past included
     const isOpen = c => c.abstract_deadline && daysUntil(c.abstract_deadline) >= 0;
@@ -288,7 +286,7 @@
   }
   function render(reset){
     if (reset) shown = PAGE_SIZE;
-    $("broadwrap").hidden = !$("animal").value || $("animal").value === "All species";
+    $("broadwrap").hidden = !$("animal").value;
     const list = filtered();
     const upcoming = list.filter(c => !c.isPast).length;
     $("count").textContent = list.length
