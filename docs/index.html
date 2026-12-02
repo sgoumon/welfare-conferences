@@ -159,10 +159,13 @@
   $("freq").textContent = "Updated automatically " + (data.update_frequency || "every week");
   const upd = new Date(data.updated);
   const updText = upd.toLocaleString("en-GB", {day:"numeric", month:"short", year:"numeric", hour:"2-digit", minute:"2-digit", timeZone:"Europe/Zurich"});
+  // CET in winter, CEST in summer (read from the actual offset on that date)
+  const off = new Intl.DateTimeFormat("en-GB", {timeZone:"Europe/Zurich", timeZoneName:"longOffset"}).formatToParts(upd).find(p => p.type === "timeZoneName")?.value || "";
+  const tz = off.includes("+02") ? "CEST" : "CET";
   const ageDays = (Date.now() - upd) / 86400000;
   const ago = ageDays < 1 ? "today" : ageDays < 2 ? "yesterday" : `${Math.floor(ageDays)} days ago`;
-  $("lastrun").innerHTML = `Last update: <b>${esc(ago)}</b> (${esc(updText)} Swiss time)`;
-  $("updated").textContent = `Last updated ${updText} (Swiss time).`;
+  $("lastrun").innerHTML = `Last update: <b>${esc(ago)}</b> (${esc(updText)} ${tz})`;
+  $("updated").textContent = `Last updated ${updText} ${tz}.`;
   if (ageDays > STALE_DAYS){
     $("stale").hidden = false;
     $("stale").textContent = `This list has not been refreshed since ${updText}. Please check dates on each conference website.`;
