@@ -12,7 +12,7 @@
 #   abstract_deadline     – YYYY-MM-DD (leave out if unknown)
 #   registration_deadline – YYYY-MM-DD, early-bird or final, say which in notes
 #   topics                – animal and theme tags from sources.yaml (animals:, themes:), mixed in one list;
-#                           leave out animal tags for conferences covering all species
+#                           leave out the animal category for conferences covering all categories
 #   notes                 – short free text shown on the page
 #   verify: true          – listed under "check details" on the review page (facts from a third-party listing)
 #   deadline_check: false – stop the weekly run suggesting an abstract deadline for this conference
@@ -163,7 +163,7 @@ conferences:
     url: https://espw2027.com/
     abstract_deadline: 2026-11-02
     registration_deadline: 2027-03-12
-    topics: [Poultry]
+    topics: [Farm animals]
     notes: Registration deadline shown is early-bird.
 
   - name: "17th FELASA Congress – Innovation, Ethics, and the 3Rs in a Changing World"
@@ -219,7 +219,7 @@ conferences:
     country: Portugal
     format: in person
     url: https://www.equitationscience.com/2027-conference
-    topics: [Horses]
+    topics: [Farm animals, Companion animals]
     notes: Abstract and registration details expected in 2027.
 
   - name: 60th ISAE International Congress
@@ -478,7 +478,7 @@ conferences:
     country: Canada
     format: in person
     url: https://wpsa.com/
-    topics: [Poultry]
+    topics: [Farm animals]
 
   - name: Animal Behavior Society Annual Meeting 2026
     series: ABS Annual Meeting
@@ -522,7 +522,7 @@ conferences:
     country: Denmark
     format: hybrid
     url: https://www.equitationscience.com/2026-conference
-    topics: [Horses]
+    topics: [Farm animals, Companion animals]
 
   - name: ECBB 2026 – European Conference for Behavioural Biology (ASAB Summer)
     series: ECBB

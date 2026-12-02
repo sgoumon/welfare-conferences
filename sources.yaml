@@ -26,14 +26,14 @@ settings:
 
 # Tags used for the two filters on the page. Conferences in the starting list get the tags written in
 # their `topics:` line; automatic ones get them from these keywords in their title.
-# A conference with no animal tag is shown as "All species"; with no theme tag, as "General welfare science".
-animals:           # shown in this order in the "Animals" filter
-  Farm animals: [farm, livestock, dairy, cattle, cow*, pig*, swine, porcine, sheep, goat*, buiatri*, ruminant*, EAAP]
-  Poultry: [poultry, broiler*, hen*, chicken*, laying, WPSA, avian]
+# A conference with no category covers all categories; with no theme tag, it gets "General welfare science".
+# Horses count as both farm and companion animals; aquaculture as both farm and aquatic animals.
+animals:           # categories, shown in this order in the "Category" filter
+  Farm animals: [farm, livestock, dairy, cattle, cow*, pig*, swine, porcine, sheep, goat*, buiatri*, ruminant*, EAAP,
+                 poultry, broiler*, hen*, chicken*, laying, WPSA, avian, horse*, equine, equitation, ISES, aquaculture]
   Aquatic animals: [fish, aquatic, aquaculture, crustacean*, cephalopod*, shrimp]
   Laboratory animals: [laboratory, lab animal*, FELASA, AALAS, LASA, research animal*]
-  Companion animals: [companion, dog*, cat, cats, canine, feline, pet*, shelter*]
-  Horses: [horse*, equine, equitation, ISES]
+  Companion animals: [companion, dog*, cat, cats, canine, feline, pet*, shelter*, horse*, equine, equitation, ISES]
   Zoo & wild animals: [zoo*, wild*, wildlife, BIAZA, EAZA, aquari*]
 
 themes:            # shown in this order in the "Theme" filter
