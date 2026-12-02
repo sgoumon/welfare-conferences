@@ -13,7 +13,11 @@
 #   registration_deadline – YYYY-MM-DD, early-bird or final, say which in notes
 #   topics                – choose from the list in sources.yaml (topics:)
 #   notes                 – short free text shown on the page
-#   verify: true          – shows "check details" on the page (facts from a third-party listing)
+#   verify: true          – listed under "check details" on the review page (facts from a third-party listing)
+#   deadline_check: false – stop the weekly run suggesting an abstract deadline for this conference
+#   change_check: false   – stop the weekly "possible change" warning for this conference
+# Each Monday the script reads the website of every upcoming conference and warns you (GitHub issue)
+# if the dates or deadlines listed here can no longer be found there.
 #
 # Past editions stay on the page under "Show past conferences" for archive_years (sources.yaml).
 
@@ -169,7 +173,7 @@ conferences:
     city: Cologne
     country: Germany
     format: in person
-    url: https://felasa.eu/events
+    url: https://felasa.eu/announcements/id/72/t/felasa-2027-congress-call-for-session-proposals-until-30jun26/
     topics: [Laboratory animals & 3Rs]
 
   - name: Animal Welfare Economics Conference 2027
@@ -190,8 +194,9 @@ conferences:
     end: 2027-06-17
     format: online
     url: https://scienceforanimalwelfare.org/event/science-for-animal-welfare-2027/
+    abstract_deadline: 2027-02-28
     topics: [General welfare science]
-    notes: Save-the-date; organisers say details may change.
+    notes: Four 3-hour online sessions over two days.
 
   - name: Animal Behavior Society Annual Meeting 2027
     series: ABS Annual Meeting
@@ -225,7 +230,10 @@ conferences:
     country: Austria
     format: in person
     url: https://www.vetmeduni.ac.at/isae2027
+    abstract_deadline: 2027-02-15
+    registration_deadline: 2027-05-07
     topics: [General welfare science, Behaviour & cognition, Farm animals]
+    notes: Abstract submission opened 1 Dec 2026; registration opens 15 Feb 2027. Registration deadline shown is early-bird (also for presenters).
 
   - name: WC14 – 14th World Congress on Alternatives and Animal Use in the Life Sciences
     series: World Congress on Alternatives
@@ -275,7 +283,7 @@ conferences:
     format: in person
     url: https://www.asab.org/conferences-events/2027/4/7/asab-spring-2027
     topics: [Behaviour & cognition]
-    verify: true
+    notes: Traditionally a postgraduate and early-career conference. Abstract deadline to be confirmed.
 
   - name: Measuring Behavior 2027
     series: Measuring Behavior
@@ -293,60 +301,60 @@ conferences:
     series: ESPHM
     start: 2027-05-12
     end: 2027-05-14
-    city: Rennes
+    city: Rennes (Couvent des Jacobins)
     country: France
     format: in person
     url: https://www.esphm2027.org/
+    abstract_deadline: 2026-12-07
     topics: [Farm animals]
-    verify: true
 
   - name: AI4AS 2027 – Artificial Intelligence for Animal Science
     series: AI4AS
     organiser: European Federation of Animal Science (EAAP)
     start: 2027-06-07
     end: 2027-06-09
-    city: Uppsala
+    city: Uppsala (SLU Ultuna campus)
     country: Sweden
     format: in person
     url: https://ai4as.eaap.org/
+    abstract_deadline: 2027-01-29
     topics: [Precision livestock & technology, Farm animals]
-    verify: true
 
   - name: EAAP International Pig Science Forum
     series: EAAP Pig Science Forum
     organiser: European Federation of Animal Science (EAAP)
     start: 2027-06-23
     end: 2027-06-25
-    city: Bologna
+    city: Bologna (University of Bologna, DISTAL)
     country: Italy
     format: in person
-    url: https://eaap.org/eaap-event/eaap-international-pig-science-forum/
+    url: https://pigscience.eaap.org/
     topics: [Farm animals]
-    verify: true
+    notes: Registration opens late December 2026.
 
   - name: 10th International Conference on the Welfare Assessment of Animals at Farm Level (WAFL 2027)
     series: WAFL
     start: 2027-06-30
     end: 2027-07-02
-    city: Barcelona
+    city: Barcelona (Auditori de l'Illa Diagonal)
     country: Spain
     format: in person
     url: https://www.wafl2027bcn.org/
+    abstract_deadline: 2027-02-01
+    registration_deadline: 2027-05-01
     topics: [Farm animals, General welfare science]
-    verify: true
-    notes: Held every three years. Abstract deadline not announced yet.
+    notes: Held every three years. Registration deadline shown is early-bird.
 
   - name: Behaviour 2027 – International Ethological Congress (ASAB Summer)
     series: Behaviour (International Ethological Congress)
     start: 2027-08-23
     end: 2027-08-27
-    city: Vienna
+    city: Vienna (University of Vienna main campus)
     country: Austria
     format: in person
     url: https://behaviour2027.eventsairsite.com/
     topics: [Behaviour & cognition]
-    verify: true
-    notes: Abstract submission expected December 2026 – March 2027.
+    notes: XXXIX International Ethological Congress. Abstract submission opens December 2026 and closes March 2027 (exact date not given yet).
 
   - name: ECBB 2028 – European Conference for Behavioural Biology
     series: ECBB

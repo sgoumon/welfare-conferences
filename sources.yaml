@@ -20,6 +20,8 @@ settings:
   request_delay_seconds: 1.5
   user_agent: "AWS-Toolbox-Conferences/1.0 (+https://www.sebastiengoumon.com)"
   check_links: true                # review page lists starting-list links that fail
+  check_for_changes: true          # check listed dates/deadlines still appear on each conference website
+  look_for_deadlines: true         # read conference websites for abstract deadlines missing from the list
   submit_url: ""                   # link to your Google Form; shows a "Suggest a conference" button
 
 # Topic labels used for filters. Automatic events get topics from these keywords (title only).
