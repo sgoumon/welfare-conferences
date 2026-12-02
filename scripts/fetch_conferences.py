@@ -753,6 +753,44 @@ def attention_items(curated: list, fetcher: Fetcher | None, check_links: bool) -
     return sorted(items, key=lambda a: order.get(a["type"], 9))
 
 
+# --------------------------------------------------------------------------- weekly reminder
+
+def write_notice(trial_list: list, attention: list, statuses: list, settings: dict) -> None:
+    """Write review_notice.md if something needs a look; the workflow turns it into a GitHub issue."""
+    path = ROOT / "review_notice.md"
+    if path.exists():
+        path.unlink()
+    new_events = [r for r in trial_list if r.get("first_seen") == TODAY.isoformat()]
+    urgent = [a for a in attention if a["type"] in ("link problem", "deadline soon")]
+    broken = [s for s in statuses if s["status"] != "ok"]
+    if not (new_events or urgent or broken):
+        return
+    site = settings.get("site_url", "").rstrip("/")
+    lines = [f"Weekly check of {TODAY:%d %b %Y}.", ""]
+    if site:
+        lines += [f"**Review page:** {site}/?data=trial.json", ""]
+    if new_events:
+        lines += [f"### {len(new_events)} new conference(s) on the review list", ""]
+        for r in new_events[:40]:
+            place = ", ".join(x for x in [r.get("city"), r.get("country")] if x) or r.get("format", "")
+            lines.append(f"- {r['start']} – [{r['name']}]({r.get('url') or r.get('source_url', '')}) – {place} "
+                         f"(from {r['source']})")
+        if len(new_events) > 40:
+            lines.append(f"- … and {len(new_events) - 40} more on the review page")
+        lines.append("")
+    if urgent:
+        lines += ["### Needs attention", ""]
+        lines += [f"- **{a['type']}:** {a['name']} – {a['detail']}" for a in urgent]
+        lines.append("")
+    if broken:
+        lines += ["### Sources with problems", ""]
+        lines += [f"- **{s['name']}:** {s['status']}" for s in broken]
+        lines.append("")
+    lines.append("Close this issue when you have dealt with it. Next week's check opens a new one if needed.")
+    path.write_text("\n".join(lines), encoding="utf-8")
+    print(f"Reminder written: {len(new_events)} new, {len(urgent)} urgent, {len(broken)} source problem(s)")
+
+
 # --------------------------------------------------------------------------- main
 
 def main() -> int:
@@ -843,6 +881,7 @@ def main() -> int:
         json.dumps({**meta, "conferences": trial_list, "attention": attention}, ensure_ascii=False, indent=1),
         encoding="utf-8")
     (DOCS / "conferences.ics").write_text(build_ics(public_list), encoding="utf-8", newline="")
+    write_notice(trial_list, attention, statuses, settings)
     print(f"Public: {len(public_list)} conferences; review list: {len(trial_list)}; attention: {len(attention)}")
     return 0
 
