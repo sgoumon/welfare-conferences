@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T22:40:49+00:00",
- "today": "2026-12-02",
+ "updated": "2026-12-07T05:38:44+00:00",
+ "today": "2026-12-07",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
  "animal_labels": [
@@ -973,15 +973,21 @@
    "url": "https://www.animalbehaviorsociety.org/2027/abstracts.php"
   },
   {
+   "type": "link problem",
+   "name": "IOCAN 2027 – 5th International Online Conference on Animals",
+   "detail": "Link returned 403 (site may block automated checks; open it to confirm).",
+   "url": "https://sciforum.net/event/iocan2027"
+  },
+  {
    "type": "deadline soon",
    "name": "SENTIENCE: Science, Ethics, Law",
-   "detail": "Abstract deadline in 9 day(s) (2026-12-11).",
+   "detail": "Abstract deadline in 4 day(s) (2026-12-11).",
    "url": "https://www.lse.ac.uk/sentience/news/sentience-science-ethics-law-call-for-abstracts"
   },
   {
    "type": "deadline soon",
    "name": "ESPHM 2027 – European Symposium of Porcine Health Management",
-   "detail": "Abstract deadline in 5 day(s) (2026-12-07).",
+   "detail": "Abstract deadline in 0 day(s) (2026-12-07).",
    "url": "https://www.esphm2027.org/"
   },
   {
