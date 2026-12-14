@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:17:45+00:00",
+ "updated": "2026-12-14T19:46:49+00:00",
  "today": "2026-12-14",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
@@ -23,7 +23,7 @@
    "name": "Starting list",
    "home": "",
    "status": "ok",
-   "count": 50,
+   "count": 51,
    "trial": false
   },
   {

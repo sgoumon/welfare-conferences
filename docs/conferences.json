@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:17:45+00:00",
+ "updated": "2026-12-14T19:46:49+00:00",
  "today": "2026-12-14",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
@@ -23,7 +23,7 @@
    "name": "Starting list",
    "home": "",
    "status": "ok",
-   "count": 50,
+   "count": 51,
    "trial": false
   },
   {
@@ -973,6 +973,37 @@
    ],
    "region": "Europe",
    "id": "703f07397d"
+  },
+  {
+   "name": "RSPCA Animal Welfare Seminar 2027 – Ripples and waves: Human behaviour shaping the lives of animals",
+   "series": "RSPCA Australia Animal Welfare Seminar",
+   "organiser": "RSPCA Australia",
+   "start": "2027-02-24",
+   "end": "2027-02-25",
+   "year": 2027,
+   "city": "",
+   "country": "",
+   "format": "online",
+   "url": "https://www.rspca.org.au/learn/animal-welfare-seminar",
+   "abstract_deadline": "",
+   "registration_deadline": "",
+   "abstracts_closed": false,
+   "topics": [
+    "All species",
+    "General welfare science"
+   ],
+   "notes": "Annual seminar. Registration is open.",
+   "verify": false,
+   "source": "Starting list",
+   "origin": "curated",
+   "animals": [
+    "All species"
+   ],
+   "themes": [
+    "General welfare science"
+   ],
+   "region": "Online",
+   "id": "1b7ca46258"
   },
   {
    "name": "IOCAN 2027 – 5th International Online Conference on Animals",
