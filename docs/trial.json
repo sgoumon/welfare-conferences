@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T05:38:44+00:00",
- "today": "2026-12-07",
+ "updated": "2026-12-14T06:17:45+00:00",
+ "today": "2026-12-14",
  "update_frequency": "weekly, on Mondays",
  "submit_url": "",
  "animal_labels": [
@@ -938,12 +938,6 @@
  "attention": [
   {
    "type": "possible change",
-   "name": "ASAB & PSGB Winter Conference 2026 – Social Learning and Culture",
-   "detail": "Could not find the start date 08 Dec 2026 on the website. They may have changed, or the site writes them differently. Check, then update conferences.yaml (or add `change_check: false` to stop this warning).",
-   "url": "https://asabpsgbwinter.github.io/2026/"
-  },
-  {
-   "type": "possible change",
    "name": "17th FELASA Congress – Innovation, Ethics, and the 3Rs in a Changing World",
    "detail": "Could not find the start date 07 Jun 2027 on the website. They may have changed, or the site writes them differently. Check, then update conferences.yaml (or add `change_check: false` to stop this warning).",
    "url": "https://felasa.eu/announcements/id/72/t/felasa-2027-congress-call-for-session-proposals-until-30jun26/"
@@ -971,24 +965,6 @@
    "name": "Animal Behavior Society Annual Meeting 2027",
    "detail": "The website seems to give an abstract deadline of 22 Mar 2027 (“Deadline March 22, 2027 by 11:59 pm ET”). If right, add `abstract_deadline: 2027-03-22` in conferences.yaml; if wrong, add `deadline_check: false` there.",
    "url": "https://www.animalbehaviorsociety.org/2027/abstracts.php"
-  },
-  {
-   "type": "link problem",
-   "name": "IOCAN 2027 – 5th International Online Conference on Animals",
-   "detail": "Link returned 403 (site may block automated checks; open it to confirm).",
-   "url": "https://sciforum.net/event/iocan2027"
-  },
-  {
-   "type": "deadline soon",
-   "name": "SENTIENCE: Science, Ethics, Law",
-   "detail": "Abstract deadline in 4 day(s) (2026-12-11).",
-   "url": "https://www.lse.ac.uk/sentience/news/sentience-science-ethics-law-call-for-abstracts"
-  },
-  {
-   "type": "deadline soon",
-   "name": "ESPHM 2027 – European Symposium of Porcine Health Management",
-   "detail": "Abstract deadline in 0 day(s) (2026-12-07).",
-   "url": "https://www.esphm2027.org/"
   },
   {
    "type": "dates missing",
@@ -1025,6 +1001,12 @@
    "name": "AALAS National Meeting",
    "detail": "Latest listed edition ended 2026-10-29. Add the next one to conferences.yaml when it is announced.",
    "url": "https://www.aalas.org/meeting/main"
+  },
+  {
+   "type": "next edition",
+   "name": "ASAB Winter",
+   "detail": "Latest listed edition ended 2026-12-10. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://asabpsgbwinter.github.io/2026/"
   },
   {
    "type": "next edition",
@@ -1073,6 +1055,12 @@
    "name": "RSPCA Focus on Severe Suffering",
    "detail": "Latest listed edition ended 2026-11-23. Add the next one to conferences.yaml when it is announced.",
    "url": "https://nc3rs.org.uk/events/6th-rspca-uk-focus-severe-suffering-meeting"
+  },
+  {
+   "type": "next edition",
+   "name": "SCAW Winter",
+   "detail": "Latest listed edition ended 2026-12-08. Add the next one to conferences.yaml when it is announced.",
+   "url": "https://www.scaw.com/annual-winter-conference"
   },
   {
    "type": "next edition",
