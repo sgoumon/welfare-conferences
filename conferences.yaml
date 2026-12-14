@@ -93,6 +93,16 @@ conferences:
     url: https://eusaat.eu/congress/welcome/
     topics: [Laboratory animals, 3Rs]
 
+  - name: "RSPCA Animal Welfare Seminar 2027 – Ripples and waves: Human behaviour shaping the lives of animals"
+    series: RSPCA Australia Animal Welfare Seminar
+    organiser: RSPCA Australia
+    start: 2027-02-24
+    end: 2027-02-25
+    format: online
+    url: https://www.rspca.org.au/learn/animal-welfare-seminar
+    topics: [General welfare science]
+    notes: Annual seminar. Registration is open.
+
   - name: ETHO 2027 – Annual Meeting of the Ethological Society
     series: EthoGes Annual Meeting
     organiser: Ethologische Gesellschaft, hosted by the Max Planck Institute of Animal Behavior
